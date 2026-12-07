@@ -23,13 +23,16 @@
     reveals.forEach(function (el) { el.classList.add('in'); });
   }
 
-  // Carousel
+  // Carousel: native scroll-snap for touch; mouse drag, wheel, arrows and keys on desktop.
   document.querySelectorAll('[data-carousel]').forEach(function (root) {
     var track = root.querySelector('.track');
     var items = Array.prototype.slice.call(track.children);
     var dots = root.querySelector('.dots');
     var count = root.querySelector('.count');
-    var current = 0;
+    var last = items.length - 1;
+    var current = 0, target = 0, navUntil = 0;
+    var prevBtns = [], nextBtns = [];
+
     items.forEach(function (_, i) {
       var b = document.createElement('button');
       b.type = 'button';
@@ -37,16 +40,52 @@
       b.addEventListener('click', function () { go(i); });
       dots.appendChild(b);
     });
+    track.querySelectorAll('img').forEach(function (img) { img.draggable = false; });
+
+    // Side arrows over the track (shown only on hover-capable desktop pointers via CSS).
+    var stage = document.createElement('div');
+    stage.className = 'track-stage';
+    track.parentNode.insertBefore(stage, track);
+    stage.appendChild(track);
+    [['prev', '이전 화면', 'M15 6l-6 6 6 6'], ['next', '다음 화면', 'M9 6l6 6-6 6']].forEach(function (d) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'arrow side side-' + d[0];
+      b.setAttribute('aria-label', d[1]);
+      b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + d[2] + '"/></svg>';
+      stage.appendChild(b);
+      (d[0] === 'prev' ? prevBtns : nextBtns).push(b);
+    });
+    var p0 = root.querySelector('[data-prev]'), n0 = root.querySelector('[data-next]');
+    if (p0) prevBtns.push(p0);
+    if (n0) nextBtns.push(n0);
+    prevBtns.forEach(function (b) { b.addEventListener('click', function () { step(-1); }); });
+    nextBtns.forEach(function (b) { b.addEventListener('click', function () { step(1); }); });
+
+    function base() { return Date.now() < navUntil ? target : current; }
+    function step(dir) { go(base() + dir); }
     function go(i) {
-      i = Math.max(0, Math.min(items.length - 1, i));
+      i = Math.max(0, Math.min(last, i));
+      target = i;
+      navUntil = Date.now() + 450;
       var el = items[i];
       track.scrollTo({ left: el.offsetLeft - (track.clientWidth - el.clientWidth) / 2, behavior: 'smooth' });
+    }
+    function nearest() {
+      var mid = track.scrollLeft + track.clientWidth / 2, best = 0, bestD = Infinity;
+      items.forEach(function (el, k) {
+        var d = Math.abs(el.offsetLeft + el.clientWidth / 2 - mid);
+        if (d < bestD) { bestD = d; best = k; }
+      });
+      return best;
     }
     function mark(i) {
       current = i;
       items.forEach(function (el, k) { el.classList.toggle('active', k === i); });
       Array.prototype.forEach.call(dots.children, function (d, k) { d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
       if (count) count.textContent = (i + 1) + ' / ' + items.length;
+      prevBtns.forEach(function (b) { b.disabled = i === 0; });
+      nextBtns.forEach(function (b) { b.disabled = i === last; });
     }
     var ticking = false;
     track.addEventListener('scroll', function () {
@@ -54,21 +93,74 @@
       ticking = true;
       requestAnimationFrame(function () {
         ticking = false;
-        var mid = track.scrollLeft + track.clientWidth / 2, best = 0, bestD = Infinity;
-        items.forEach(function (el, k) {
-          var d = Math.abs(el.offsetLeft + el.clientWidth / 2 - mid);
-          if (d < bestD) { bestD = d; best = k; }
-        });
+        var best = nearest();
         if (best !== current) mark(best);
       });
     }, { passive: true });
-    var prev = root.querySelector('[data-prev]'), next = root.querySelector('[data-next]');
-    if (prev) prev.addEventListener('click', function () { go(current - 1); });
-    if (next) next.addEventListener('click', function () { go(current + 1); });
-    track.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowRight') { e.preventDefault(); go(current + 1); }
-      if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+
+    // Keyboard when the track (or anything inside the carousel) is focused.
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+      else if (e.key === 'Home') { e.preventDefault(); go(0); }
+      else if (e.key === 'End') { e.preventDefault(); go(last); }
     });
+
+    // Vertical wheel -> one slide per gesture, only while the carousel can still move that way.
+    var wheelAcc = 0, wheelLock = 0;
+    track.addEventListener('wheel', function (e) {
+      if (e.ctrlKey) return;
+      var dx = e.deltaX, dy = e.deltaY;
+      if (e.deltaMode === 1) { dx *= 16; dy *= 16; }
+      if (Math.abs(dx) >= Math.abs(dy)) return; // native horizontal scroll (trackpads, shift+wheel)
+      var dir = dy > 0 ? 1 : -1, b = base();
+      if ((dir > 0 && b >= last) || (dir < 0 && b <= 0)) { wheelAcc = 0; return; } // let the page scroll
+      e.preventDefault();
+      var now = Date.now();
+      if (now < wheelLock) return;
+      if (wheelAcc * dir < 0) wheelAcc = 0;
+      wheelAcc += dy;
+      if (Math.abs(wheelAcc) >= 40) { wheelAcc = 0; wheelLock = now + 380; go(b + dir); }
+    }, { passive: false });
+
+    // Mouse drag (pointer events). Touch and pen keep native swiping.
+    var drag = null, suppressClick = false, snapTimer = 0;
+    track.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      drag = { x: e.clientX, left: track.scrollLeft, from: current, moved: false, id: e.pointerId };
+    });
+    track.addEventListener('pointermove', function (e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      var dx = e.clientX - drag.x;
+      if (!drag.moved) {
+        if (Math.abs(dx) < 5) return;
+        drag.moved = true;
+        clearTimeout(snapTimer);
+        try { track.setPointerCapture(e.pointerId); } catch (err) {}
+        track.classList.add('dragging');
+      }
+      track.scrollLeft = drag.left - dx;
+    });
+    function endDrag(e) {
+      if (!drag || (e && e.pointerId !== drag.id)) return;
+      var d = drag;
+      drag = null;
+      if (!d.moved) return;
+      suppressClick = true;
+      setTimeout(function () { suppressClick = false; }, 0);
+      var moved = d.left - track.scrollLeft, i = nearest();
+      if (i === d.from && Math.abs(moved) > 40) i = d.from + (moved < 0 ? 1 : -1);
+      go(i);
+      snapTimer = setTimeout(function () { track.classList.remove('dragging'); }, 500);
+    }
+    track.addEventListener('pointerup', endDrag);
+    track.addEventListener('pointercancel', endDrag);
+    track.addEventListener('lostpointercapture', endDrag);
+    track.addEventListener('click', function (e) {
+      if (suppressClick) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+    track.addEventListener('dragstart', function (e) { e.preventDefault(); });
+
     mark(0);
   });
 

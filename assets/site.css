@@ -200,10 +200,17 @@ p { margin: 0; }
 .gallery { background: var(--ink); color: #fff; }
 .gallery .section-head p { color: #bdbdbd; }
 .gallery .eyebrow { color: var(--brand-soft); }
+.track-stage { position: relative; }
 .track {
-  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px var(--gutter) 8px;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+  /* Side padding lets the first and last screens sit in the center too. */
+  padding: 4px max(var(--gutter), calc(50% - min(34vw, 150px))) 8px;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
 }
+.track:focus-visible { outline: 2px solid var(--brand-soft); outline-offset: -2px; }
+.track img { -webkit-user-drag: none; user-select: none; pointer-events: none; }
+.track.dragging { scroll-snap-type: none; cursor: grabbing; user-select: none; }
+.track.dragging figure { transition: none; }
 .track::-webkit-scrollbar { display: none; }
 .track figure { margin: 0; flex: 0 0 min(68vw, 300px); scroll-snap-align: center; border-radius: 20px; overflow: hidden; background: #222; transition: transform .35s, opacity .35s; }
 .track figure:not(.active) { opacity: .55; transform: scale(.95); }
@@ -215,6 +222,20 @@ p { margin: 0; }
 .arrow { width: 40px; height: 40px; border-radius: 50%; border: 1px solid #444; background: transparent; color: #fff; display: grid; place-items: center; cursor: pointer; }
 .arrow:hover { background: #222; }
 .arrow svg { width: 18px; height: 18px; }
+.arrow:disabled { opacity: .35; cursor: default; background: transparent; }
+.arrow.side { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .track { cursor: grab; }
+  .arrow.side {
+    display: grid; position: absolute; top: 50%; z-index: 2; width: 52px; height: 52px; margin-top: -26px;
+    background: rgba(20, 20, 20, .72); border-color: #555; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  }
+  .arrow.side:hover:not(:disabled) { background: rgba(50, 50, 50, .9); }
+  .arrow.side:disabled { opacity: 0; pointer-events: none; }
+  .arrow.side svg { width: 22px; height: 22px; }
+  .side-prev { left: max(16px, calc(50% - min(34vw, 150px) - 84px)); }
+  .side-next { right: max(16px, calc(50% - min(34vw, 150px) - 84px)); }
+}
 
 /* Guide page */
 .page-hero { padding: 48px 0 8px; }
