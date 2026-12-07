@@ -1,4 +1,275 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OneStep</title>
-<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;line-height:1.6;color:#222;background:#fff}a{color:#1a5fd0}</style></head>
-<body><h1>OneStep</h1><ul><li><a href="privacy/">개인정보처리방침</a></li><li><a href="account-deletion/">계정 및 데이터 삭제</a></li></ul><p>문의: onestepgaza@gmail.com</p></body></html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OneStep:Log — 운동 계획부터 결과까지</title>
+<meta name="description" content="크로스핏 WOD·하이록스·러닝·웨이트의 계획과 결과를 한곳에 기록하는 운동 일지 앱 OneStep:Log. 사진 인식, AI 코치, 오운완 꾸미기까지.">
+<link rel="canonical" href="https://onestep-app.github.io/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OneStep:Log — 운동 계획부터 결과까지">
+<meta property="og:description" content="크로스핏 WOD·하이록스·러닝·웨이트 계획과 기록을 한곳에. 사진 인식과 AI 코치까지.">
+<meta property="og:image" content="https://onestep-app.github.io/assets/img/og.jpg">
+<meta property="og:url" content="https://onestep-app.github.io/">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/pretendard-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="OneStep:Log 홈"><img src="assets/img/icon-64.png" width="32" height="32" alt="">OneStep:Log</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a class="hide-sm" href="#features">기능</a>
+      <a href="guide/">사용 가이드</a>
+      <a class="nav-cta" href="#join">테스트 참여</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow reveal">운동 일지 앱</p>
+        <h1 class="reveal d1">OneStep<span class="colon">:</span>Log</h1>
+        <p class="lead reveal d2">계획한 운동부터<br>끝낸 기록까지, 한곳에.</p>
+        <p class="sub reveal d3">크로스핏 WOD, 하이록스, 러닝, 웨이트. 오늘 할 운동을 계획하고, 끝나면 결과를 남기세요. 사진 한 장으로 기록을 채우고, 궁금한 건 AI 코치에게 물어볼 수 있어요.</p>
+        <div class="actions reveal d3">
+          <a class="btn" href="#join">테스트 참여하기</a>
+          <a class="btn ghost" href="guide/">1분 사용 가이드</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal d2">
+        <span class="float-tag t1"><span class="dot"></span>계획 · 인터벌 6 km</span>
+        <img class="phone" src="assets/img/shot-01-home.webp" srcset="assets/img/shot-01-home.webp 540w, assets/img/shot-01-home@2x.webp 720w" sizes="300px" width="540" height="960" alt="OneStep:Log 홈 화면. 다음 운동, 운동 등록 버튼, 오운완 꾸미기, 내 목표가 보인다." fetchpriority="high">
+        <span class="float-tag t2"><span class="dot"></span>완료 · 5 km 28:30</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Test CTA -->
+  <section id="join" class="wrap" aria-labelledby="join-title">
+    <div class="cta-card reveal">
+      <div>
+        <h2 id="join-title">테스트에 참여해 주세요</h2>
+        <p style="margin-top:8px">OneStep:Log는 지금 Android 비공개 테스트를 준비하고 있어요. 써 보고 불편한 점을 알려 주시면 큰 힘이 됩니다.</p>
+      </div>
+      <div>
+        <div class="row">
+          <!--
+            TODO(test-link): Google Play 비공개 테스트 링크가 나오면 아래 span을
+            <a class="btn" href="(Play 테스트 참여 URL)">Google Play에서 테스트 참여</a> 로 바꾸세요.
+            링크가 생기기 전에는 가짜 주소를 넣지 않습니다.
+          -->
+          <span class="btn" role="link" aria-disabled="true" data-placeholder="play-test-link">Google Play 테스트 링크 준비 중</span>
+          <a class="btn ghost" href="mailto:onestepgaza@gmail.com?subject=OneStep%3ALog%20%ED%85%8C%EC%8A%A4%ED%8A%B8%20%EC%B0%B8%EC%97%AC">메일로 참여 신청</a>
+        </div>
+        <p class="note" style="margin-top:12px">링크가 열리면 이 자리에서 바로 참여할 수 있어요. 만 14세 이상만 가입할 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workout types -->
+  <section class="section" aria-labelledby="types-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">종목</p>
+        <h2 id="types-title" class="reveal d1">네 가지 운동을<br>하나의 일지에</h2>
+        <p class="reveal d2">종목마다 필요한 칸이 다르니까, 기록하는 방식도 종목에 맞췄어요.</p>
+      </div>
+      <div class="types">
+        <article class="type reveal">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></div>
+          <h3>크로스핏 WOD</h3>
+          <p>For Time, AMRAP, EMOM, Tabata. 완료 시간·라운드, Rx/Scaled, PR까지.</p>
+        </article>
+        <article class="type reveal d1">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div>
+          <h3>하이록스</h3>
+          <p>레이스·시뮬레이션·훈련. 표준이나 하프 구성으로 시작해 구간을 바꿔요.</p>
+        </article>
+        <article class="type reveal d2">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4" r="2"/><path d="M8 21l3-6 3 2v5M6 12l3-4 4 1 3 3 3 1M11 15l-1-4"/></svg></div>
+          <h3>러닝</h3>
+          <p>이지런, 템포, 인터벌, 롱런. 거리와 시간을 넣으면 평균 페이스를 계산해요.</p>
+        </article>
+        <article class="type reveal d3">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 18L18 4M7 21l-4-4M21 7l-4-4M9.5 19.5l-5-5M19.5 9.5l-5-5"/></svg></div>
+          <h3>웨이트</h3>
+          <p>부위·기구로 동작을 고르고, 세트별 무게와 횟수를 카드로 정리해요.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan -> Result -->
+  <section class="section" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">계획 → 결과</p>
+        <h2 id="flow-title" class="reveal d1">운동 전에 계획하고,<br>끝나면 결과를 남겨요</h2>
+        <p class="reveal d2">계획은 <strong style="color:var(--plan)">파란색</strong>, 완료한 기록은 <strong style="color:var(--accent)">주황색</strong>. 주간표에서 이번 주가 얼마나 채워졌는지 한눈에 보여요.</p>
+      </div>
+      <div class="flow">
+        <div class="flow-step plan reveal">
+          <span class="pill plan" style="justify-self:start">01 계획</span>
+          <h3>날짜를 고르고 목표 적기</h3>
+          <p>종목 → 날짜 → 운동명·목표 세 단계면 일정이 저장돼요. 오늘의 WOD를 붙여 넣으면 형식과 동작으로 나눠 드려요.</p>
+          <img class="shot" src="assets/img/shot-02-week2.webp" width="540" height="960" loading="lazy" decoding="async" alt="주간 일정 화면. 날짜별로 완료한 운동과 예정된 운동이 나뉘어 표시된다.">
+        </div>
+        <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        <div class="flow-step result reveal d1">
+          <span class="pill done" style="justify-self:start">02 결과</span>
+          <h3>계획 그대로 결과 입력</h3>
+          <p>계획을 보면서 완료 시간, 라운드, 거리, 세트를 채워요. 결과는 나중에 입력해도 괜찮아요.</p>
+          <img class="shot" src="assets/img/shot-04-wod-result.webp" width="540" height="960" loading="lazy" decoding="async" alt="WOD 결과 입력 화면. Rx 등급과 완료 시간 6:42를 입력하고 있다.">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">기능</p>
+        <h2 id="features-title" class="reveal d1">기록은 더 빠르게,<br>운동은 더 재밌게</h2>
+      </div>
+
+      <article class="feature">
+        <div class="feature-head">
+          <p class="count reveal">FEATURE 1 / 3</p>
+          <h3 class="reveal d1"><span class="num">01.</span>사진 인식</h3>
+          <p class="reveal d2">운동 일지, WOD 칠판, 러닝 앱 요약 화면을 찍거나 골라 보세요. AI가 사진 속 글을 읽어 칸을 채워 드려요. 저장하기 전에 직접 확인하고 고칠 수 있어요.</p>
+          <a class="more reveal d3" href="guide/#photo">영상으로 보기 →</a>
+        </div>
+        <div class="pair">
+          <figure class="reveal"><img src="assets/img/shot-05-photo-ai.webp" width="540" height="960" loading="lazy" decoding="async" alt="사진 한 장으로 기록 채우기 화면. 운동 일지 사진을 AI가 읽어 세트를 채운다."></figure>
+          <figure class="reveal d1"><img src="assets/img/shot-03-cindy.webp" width="540" height="960" loading="lazy" decoding="async" alt="크로스핏 WOD 등록 화면. AMRAP 형식과 동작, 횟수가 정리되어 있다."></figure>
+        </div>
+      </article>
+
+      <article class="feature flip">
+        <div class="feature-head">
+          <p class="count reveal">FEATURE 2 / 3</p>
+          <h3 class="reveal d1"><span class="num">02.</span>AI 코치</h3>
+          <p class="reveal d2">이번 주 일정과 최근 기록, 목표를 아는 코치에게 물어보세요. 페이스나 루틴처럼 궁금한 점을 내 기록을 바탕으로 답해 줘요.</p>
+          <a class="more reveal d3" href="guide/#coach">영상으로 보기 →</a>
+        </div>
+        <div class="pair">
+          <figure class="reveal"><img src="assets/img/shot-06-coach.webp" width="540" height="960" loading="lazy" decoding="async" alt="AI 코치 대화 화면. 이번 주 운동 피드백 질문에 기록을 참고한 답변이 표시된다."></figure>
+          <figure class="reveal d1"><img src="assets/img/shot-07-records.webp" width="540" height="960" loading="lazy" decoding="async" alt="운동 기록 화면. 이번 주 러닝 5 km와 요일별 거리, 최근 운동 목록."></figure>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-head">
+          <p class="count reveal">FEATURE 3 / 3</p>
+          <h3 class="reveal d1"><span class="num">03.</span>오운완 꾸미기</h3>
+          <p class="reveal d2">사진이나 단색 배경 위에 운동 기록 카드와 OneStep 스탬프를 올려 오늘의 인증 이미지를 만들어요. 꾸미기는 휴대전화 안에서 처리되고, 바로 저장하거나 공유할 수 있어요.</p>
+          <a class="more reveal d3" href="guide/#ohunwan">영상으로 보기 →</a>
+        </div>
+        <div class="pair">
+          <figure class="reveal"><img src="assets/img/shot-08-ohunwan.webp" width="540" height="960" loading="lazy" decoding="async" alt="오운완 꾸미기 화면. 100 kg × 5 기록 카드와 오운완, PR 스탬프."></figure>
+          <figure class="reveal d1"><img src="assets/img/shot-01-home.webp" width="540" height="960" loading="lazy" decoding="async" alt="홈 화면의 오운완 꾸미기 버튼과 AI 코치 버튼."></figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Guide teaser -->
+  <section id="guide" class="section" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">사용 가이드</p>
+        <h2 id="guide-title" class="reveal d1">처음이라면,<br>이 순서대로 해 보세요</h2>
+        <p class="reveal d2">설치하고 5분이면 첫 기록을 남길 수 있어요.</p>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><div><strong>가입하기</strong><span>이메일, Google, 네이버 계정으로 시작해요.</span></div></li>
+        <li class="reveal d1"><div><strong>운동 등록</strong><span>홈의 운동 등록에서 종목 → 날짜 → 목표를 정해요.</span></div></li>
+        <li class="reveal d2"><div><strong>결과 입력</strong><span>운동이 끝나면 일정에서 결과를 채워요. 사진으로도 돼요.</span></div></li>
+        <li class="reveal d3"><div><strong>돌아보기</strong><span>주간표와 기록 탭에서 완료율과 러닝 거리를 확인해요.</span></div></li>
+      </ol>
+
+      <div class="videos" style="margin-top:40px">
+        <a class="vcard reveal" href="guide/#intro">
+          <div class="thumb"><img src="assets/video/00-intro.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+          <div class="meta"><strong>30초 소개</strong><span>종목 선택 · 운동 계획 · 결과 입력 · 30초</span></div>
+        </a>
+        <a class="vcard reveal d1" href="guide/#photo">
+          <div class="thumb"><img src="assets/video/01-photo-recognition.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+          <div class="meta"><strong>사진으로 기록하기</strong><span>사진 고르기 · 인식 결과 확인 · 저장 · 36초</span></div>
+        </a>
+        <a class="vcard reveal" href="guide/#coach">
+          <div class="thumb"><img src="assets/video/02-ai-coach.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+          <div class="meta"><strong>AI 코치에게 묻기</strong><span>질문 보내기 · 답변 확인 · 32초</span></div>
+        </a>
+        <a class="vcard reveal d1" href="guide/#ohunwan">
+          <div class="thumb"><img src="assets/video/03-ohunwan.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+          <div class="meta"><strong>오운완 꾸미기</strong><span>스탬프 · 저장 · 공유 · 34초</span></div>
+        </a>
+      </div>
+      <p style="margin-top:28px"><a class="btn" href="guide/">전체 가이드 보기</a></p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">화면 둘러보기</p>
+        <h2 id="gallery-title" class="reveal d1">OneStep:Log 미리 보기</h2>
+        <p class="reveal d2">옆으로 넘겨서 앱 화면을 살펴보세요.</p>
+      </div>
+    </div>
+    <div data-carousel>
+      <div class="track" tabindex="0" aria-label="앱 화면 미리 보기">
+        <figure><img src="assets/img/shot-01-home.webp" width="540" height="960" loading="lazy" decoding="async" alt="운동 계획과 기록을 한곳에: 홈 화면"></figure>
+        <figure><img src="assets/img/shot-02-week2.webp" width="540" height="960" loading="lazy" decoding="async" alt="한 주 일정을 한눈에: 주간 일정 화면"></figure>
+        <figure><img src="assets/img/shot-03-cindy.webp" width="540" height="960" loading="lazy" decoding="async" alt="크로스핏 WOD도 깔끔하게: WOD 등록 화면"></figure>
+        <figure><img src="assets/img/shot-04-wod-result.webp" width="540" height="960" loading="lazy" decoding="async" alt="계획 그대로 결과 입력: 결과 입력 화면"></figure>
+        <figure><img src="assets/img/shot-05-photo-ai.webp" width="540" height="960" loading="lazy" decoding="async" alt="사진 한 장으로 기록 채우기: 사진 인식 화면"></figure>
+        <figure><img src="assets/img/shot-06-coach.webp" width="540" height="960" loading="lazy" decoding="async" alt="내 기록을 아는 AI 코치: 코치 대화 화면"></figure>
+        <figure><img src="assets/img/shot-07-records.webp" width="540" height="960" loading="lazy" decoding="async" alt="주간 러닝과 최근 운동: 기록 화면"></figure>
+        <figure><img src="assets/img/shot-08-ohunwan.webp" width="540" height="960" loading="lazy" decoding="async" alt="오운완 꾸미기: 스탬프 편집 화면"></figure>
+      </div>
+      <div class="track-ctrl">
+        <button class="arrow" type="button" data-prev aria-label="이전 화면"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <div class="dots"></div>
+        <span class="count" aria-live="polite">1 / 8</span>
+        <button class="arrow" type="button" data-next aria-label="다음 화면"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon-64.png" width="32" height="32" alt="" loading="lazy">OneStep:Log</a>
+    <p>운동 계획부터 결과까지, 한 걸음씩.</p>
+    <nav aria-label="정책 및 안내">
+      <a href="guide/">사용 가이드</a>
+      <a href="privacy/">개인정보처리방침</a>
+      <a href="account-deletion/">계정 및 데이터 삭제</a>
+    </nav>
+    <dl>
+      <dt>서비스</dt><dd>OneStep:Log</dd>
+      <dt>운영</dt><dd>OneStep Lab</dd>
+      <dt>문의</dt><dd><a href="mailto:onestepgaza@gmail.com">onestepgaza@gmail.com</a></dd>
+    </dl>
+    <p>© 2026 OneStep Lab</p>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
