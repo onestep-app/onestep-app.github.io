@@ -4,6 +4,38 @@
   'use strict';
   document.documentElement.classList.add('js');
 
+  var signupToggle = document.getElementById('signup-mail-toggle');
+  if (signupToggle) {
+    var signupOptions = document.getElementById('signup-mail-options');
+    var signupAddress = document.getElementById('signup-mail-address');
+    var signupStatus = document.getElementById('signup-mail-status');
+
+    signupToggle.addEventListener('click', function () {
+      var opening = signupOptions.hidden;
+      signupOptions.hidden = !opening;
+      signupToggle.setAttribute('aria-expanded', String(opening));
+    });
+
+    document.getElementById('signup-mail-copy').addEventListener('click', async function () {
+      signupStatus.textContent = '';
+      try {
+        await navigator.clipboard.writeText(signupAddress.textContent);
+        signupStatus.textContent = '복사했어요';
+      } catch (err) {
+        signupAddress.focus();
+        var range = document.createRange();
+        range.selectNodeContents(signupAddress);
+        var selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        signupStatus.textContent = '주소를 선택했어요. 복사 단축키로 복사해 주세요.';
+      }
+    });
+
+    document.getElementById('signup-mail-fallback').hidden = true;
+    signupToggle.hidden = false;
+  }
+
   var header = document.querySelector('.site-header');
   if (header) {
     var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
