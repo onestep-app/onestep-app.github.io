@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>OneStep 개인정보처리방침</title>
+<link rel="canonical" href="https://onestep-app.github.io/privacy/">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1c1c1b; --muted: #5d5d58; --line: #e3e2dd;
+    --card: #f6f5f1; --accent: #2f5d3a; --mark: #fff3c4; --mark-fg: #5a4500;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171716; --fg: #ecebe6; --muted: #a9a8a1; --line: #34332f;
+      --card: #22211f; --accent: #9fd0a9; --mark: #4a3d0c; --mark-fg: #ffe9a0;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171716; --fg: #ecebe6; --muted: #a9a8a1; --line: #34332f;
+    --card: #22211f; --accent: #9fd0a9; --mark: #4a3d0c; --mark-fg: #ffe9a0;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 16px; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 8px; }
+  h2 { font-size: 1.15rem; margin: 40px 0 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 20px 0 8px; }
+  p, ul, ol { margin: 0 0 12px; }
+  ul, ol { padding-left: 1.3em; }
+  li { margin-bottom: 4px; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: .9rem; margin-bottom: 24px; }
+  .intro { background: var(--card); border-radius: 12px; padding: 16px; }
+  nav ol { columns: 2; column-gap: 24px; font-size: .92rem; padding-left: 1.4em; }
+  @media (max-width: 520px) { nav ol { columns: 1; } }
+  .ph { background: var(--mark); color: var(--mark-fg); border-radius: 4px; padding: 0 4px; font-weight: 600; }
+  .table-wrap { overflow-x: auto; margin: 0 0 16px; border: 1px solid var(--line); border-radius: 10px; }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .9rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--card); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  blockquote { margin: 0 0 12px; padding: 12px 16px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; }
+  footer { margin-top: 48px; color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>OneStep 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 8일 · 버전 1.3 (<a href="#s15">변경 이력</a>)</p>
+
+<div class="intro">
+<p>OneStep(이하 “운영자”)은 운동 기록 앱 OneStep:Log(이하 “서비스”)을 운영하며, 「개인정보 보호법」 등 관련 법령에 따라 이용자의 개인정보를 보호하고 관련 고충을 신속하게 처리하기 위해 다음과 같이 개인정보처리방침을 공개합니다.</p>
+<p style="margin:0">이 방침은 Android용 OneStep 앱과 관련 서버에 적용됩니다.</p>
+</div>
+
+<nav aria-label="목차">
+<h2 style="border-top:0">목차</h2>
+<ol>
+  <li><a href="#s1">처리 목적</a></li>
+  <li><a href="#s2">처리 항목과 수집 방법</a></li>
+  <li><a href="#s3">보유 및 이용 기간</a></li>
+  <li><a href="#s4">제3자 제공</a></li>
+  <li><a href="#s5">처리 위탁</a></li>
+  <li><a href="#s6">국외 이전</a></li>
+  <li><a href="#s7">광고(보상형 광고)</a></li>
+  <li><a href="#s8">파기 절차와 방법</a></li>
+  <li><a href="#s9">정보주체의 권리와 행사 방법</a></li>
+  <li><a href="#s10">만 14세 미만 아동</a></li>
+  <li><a href="#s11">안전성 확보 조치</a></li>
+  <li><a href="#s12">자동 수집 장치의 설치·운영과 거부</a></li>
+  <li><a href="#s13">개인정보 보호책임자</a></li>
+  <li><a href="#s14">권익침해 구제 방법</a></li>
+  <li><a href="#s15">방침의 변경</a></li>
+</ol>
+</nav>
+
+<h2 id="s1">1. 개인정보의 처리 목적</h2>
+<p>운영자는 다음 목적으로 개인정보를 처리하며, 목적이 바뀌면 법령에 따라 별도 동의를 받는 등 필요한 조치를 합니다.</p>
+<ol>
+  <li><strong>회원 가입과 계정 관리:</strong> 이메일 또는 Google·네이버 로그인을 통한 본인 확인, 로그인 상태 유지, 한 번에 한 기기에서만 쓰도록 하는 세션 관리, 계정 삭제 처리</li>
+  <li><strong>운동 기록 서비스 제공:</strong> 프로필, 운동 일정과 결과, 목표의 저장과 여러 기기 간 동기화</li>
+  <li><strong>AI 기능 제공:</strong> 사진 속 운동 계획을 읽어 일정 초안을 만드는 기능, 운동 기록에 근거해 답하는 AI 코치</li>
+  <li><strong>AI 사용 횟수 관리와 부정 이용 방지:</strong> 일정 기간마다 AI 사용 횟수를 제한하고, 보상형 광고 시청에 따른 추가 횟수를 한 번씩만 지급</li>
+  <li><strong>AI 답변 품질과 안전 관리:</strong> 이용자가 신고한 AI 코치 답변의 검토</li>
+  <li><strong>워치 기록 연동:</strong> 이용자가 연결한 Garmin 계정에서 러닝 기록을 불러와 운동 결과를 채우고, 경로를 선 모양 스티커로 그려 공유 이미지에 쓰도록 함</li>
+  <li><strong>광고:</strong> 이용자가 원할 때 보상형 광고를 표시하고 보상을 지급 (<a href="#s7">7항</a>)</li>
+  <li><strong>서비스 공지:</strong> 앱 업데이트와 점검 안내</li>
+</ol>
+
+<h2 id="s2">2. 처리하는 개인정보 항목과 수집 방법</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>구분</th><th>항목</th><th>수집 방법</th></tr></thead>
+<tbody>
+<tr><td>이메일 가입</td><td>(필수) 이메일 주소, 비밀번호(암호화된 형태로 Supabase Auth에 저장), 이메일 인증 여부</td><td>가입 화면에서 이용자 입력</td></tr>
+<tr><td>Google 로그인</td><td>(필수) Google 계정 고유 식별자, 이메일 주소, 이메일 인증 여부<br>(선택) Google이 제공하는 이름 등 기본 프로필 정보</td><td>이용자가 Google 로그인에 동의하면 Google로부터 받음</td></tr>
+<tr><td>네이버 로그인</td><td>(필수) 네이버 회원 고유 식별자<br>(선택) 이메일 주소, 이름 등 네이버가 제공하는 기본 프로필 정보</td><td>이용자가 네이버 로그인에 동의하면 네이버로부터 받음</td></tr>
+<tr><td>로그인 유형 및 연령 확인</td><td>(필수) 로그인 유형(이메일, Google, 네이버), 만 14세 이상 확인 여부와 확인 시각</td><td>로그인 방식과 가입 시 연령 확인을 기록</td></tr>
+<tr><td>프로필</td><td>(필수) 닉네임<br>(선택) 이름, 키, 몸무게<br>프로필 변경 이력(변경 전·후 값과 시각)</td><td>프로필 화면에서 이용자 입력. 이름은 소셜 로그인 정보로 미리 채울 수 있음</td></tr>
+<tr><td>운동 기록</td><td>운동 날짜, 종목, 운동명, 계획(목표), 결과(거리, 시간, 세트별 중량과 횟수, 운동 기구), 운동 목표</td><td>이용자 입력, 또는 이용자가 확인한 AI 제안</td></tr>
+<tr><td>사진 분석</td><td>이용자가 고른 사진 한 장(긴 변 2048px 이하 JPEG로 줄여 전송)</td><td>갤러리에서 고르거나 촬영한 뒤 AI 인식을 선택한 경우에만 OpenAI로 전송. 운영자 서버에는 사진을 저장하지 않음</td></tr>
+<tr><td>AI 코치</td><td>질문과 직전 대화(최대 9개 메시지), 최근 운동 기록과 이번 주 일정(최대 55건), 주간 요약, 운동 목표</td><td>이용자가 질문할 때 전송. 대화 내용은 운영자 서버에 저장하지 않음</td></tr>
+<tr><td>AI 답변 신고</td><td>신고한 답변 원문, 신고 사유, 신고 시각</td><td>이용자가 신고를 선택하고 전송에 동의할 때</td></tr>
+<tr><td>AI 사용 관리</td><td>AI 역할(일반/관리자), 사용 횟수와 기간, 광고 보상 횟수. 한도 관리에는 로그인 유형과 인증된 이메일(이메일 가입) 또는 제공자 고유 식별자(Google·네이버)를 서버 비밀키로 변환한 값(HMAC)을 사용</td><td>AI 기능 이용 시 자동 생성</td></tr>
+<tr><td>Garmin 연동</td><td>(필수) Garmin 사용자 식별자, 연동 토큰</td><td>이용자가 앱에서 Garmin 연결에 동의하면 Garmin으로부터 받음</td></tr>
+<tr><td>워치 러닝 기록</td><td>운동 종류, 시작 시각, 운동 시간, 거리, 평균 페이스, 평균·최고 심박수, 소모 칼로리</td><td>연동한 이용자의 러닝 기록이 생길 때 Garmin이 운영자 서버로 전달 (<a href="#s2-health">건강정보 별도 동의</a>)</td></tr>
+<tr><td>러닝 경로</td><td>러닝 중 기록된 위치 좌표(GPS)와 시각</td><td>같은 방식. 앱이 경로를 그리는 데에만 사용</td></tr>
+<tr><td>광고 보상</td><td>보상 티켓(무작위 ID, 발급·만료 시각), Google이 보낸 거래 ID, 광고 단위 ID, 지급 결과와 시각</td><td>보상형 광고 시청 시 자동 생성 (<a href="#s7">7항</a>)</td></tr>
+<tr><td>자동 생성 정보</td><td>계정 ID, 로그인 세션 정보, 가입·로그인 시각, IP 주소 등 서비스 이용 과정에서 Supabase가 남기는 접속 기록</td><td>서비스 이용 시 자동 생성</td></tr>
+<tr><td>광고 SDK</td><td>광고 ID, 기기와 앱 정보, IP 주소로 추정한 대략적 위치, 광고 상호작용 정보, 비정상 종료 로그 등 진단 정보</td><td>Google Mobile Ads SDK가 수집해 Google에 전송 (<a href="#s7">7항</a>, <a href="#s12">12항</a>)</td></tr>
+</tbody>
+</table></div>
+<p>사진과 카메라는 이용자가 사진 관련 기능을 쓸 때만 사용합니다. 사진은 기기 안에서 처리하며, 이용자가 AI 인식을 선택한 경우에만 해당 사진 한 장을 서버를 거쳐 OpenAI로 보내 분석합니다. 운영자 서버에는 사진을 저장하지 않습니다. 이용자가 저장을 선택한 이미지는 이용자 기기의 갤러리에 저장됩니다.</p>
+<p>로그인 정보는 기기의 보안 저장소(Android Keystore 기반)에 보관하며, ‘자동 로그인’을 끄면 기기에 남기지 않습니다.</p>
+<p>서비스는 결제 정보, 주민등록번호, 연락처, 마이크 음성을 수집하지 않습니다. 위치 정보는 이용자가 Garmin을 연동한 경우 러닝 경로를 그리기 위해서만 받으며, 앱이 휴대폰의 위치 권한을 요청하지는 않습니다. 운영자 서버는 이용자의 광고 ID를 받거나 저장하지 않습니다.</p>
+<h3 id="s2-health">건강정보(민감정보)의 처리</h3>
+<p>심박수 등 워치 기록은 「개인정보 보호법」상 건강에 관한 정보(민감정보)에 해당할 수 있어, Garmin 연결 전에 앱에서 <strong>별도 동의</strong>를 받습니다. 동의하지 않으면 Garmin 연동만 쓸 수 없고, 다른 기능은 그대로 쓸 수 있습니다.</p>
+
+<h2 id="s3">3. 개인정보의 보유 및 이용 기간</h2>
+<p>운영자는 처리 목적을 달성하면 개인정보를 지체 없이 파기합니다. 항목별 보유 기간은 다음과 같습니다.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>항목</th><th>보유 기간</th></tr></thead>
+<tbody>
+<tr><td>계정, 로그인 정보, 프로필과 변경 이력, 운동 기록과 목표, AI 역할, AI 답변 신고</td><td>계정 삭제 시까지. 계정을 삭제하면 한 번에 함께 삭제</td></tr>
+<tr><td>사진 분석용 사진, AI 코치 질문과 대화</td><td>운영자 서버에 저장하지 않으며, 요청을 처리한 즉시 폐기. 처리 위탁사(OpenAI)의 보관은 <a href="#s6">6항</a> 참조</td></tr>
+<tr><td>계정에 연결된 AI 요청·환급 기록</td><td>한국시간 자정 이후 정리 작업으로 삭제하며, 계정 삭제 시 즉시 삭제</td></tr>
+<tr><td>보상 티켓</td><td>유효 기간은 기본 1시간. 만료 후 1일이 지나면 정리 작업으로 삭제하며, 계정을 삭제하면 티켓도 즉시 삭제</td></tr>
+<tr><td>광고 보상 지급 기록</td><td>기록 후 30일이 지나면 정리 작업으로 삭제하며, 계정 삭제 시 즉시 삭제</td></tr>
+<tr><td>AI 사용 횟수 기록</td><td>부정 이용 방지를 위해 계정 삭제 후에도 변환한 식별값과 당일 사용·보상 횟수를 한국시간 자정까지 유지하고, 이후 정리 작업으로 삭제. 자정 전에 같은 인증 이메일(이메일 가입) 또는 같은 Google·네이버 계정으로 다시 가입하면 그날의 남은 한도가 이어짐. 이 기록에는 이메일·소셜 식별자 원문이 포함되지 않음</td></tr>
+<tr><td>Garmin 연동 토큰, 워치 러닝 기록 요약</td><td>연동 해제 또는 계정 삭제 시 즉시 삭제</td></tr>
+<tr><td>러닝 경로 좌표</td><td>앱이 경로를 받아 간 즉시 삭제하며, 늦어도 받은 뒤 7일 안에 삭제. 완성한 이미지는 이용자 기기에만 저장</td></tr>
+<tr><td>서버 접속 기록</td><td>Supabase가 이용 중인 요금제에 따라 정한 로그 보존 기간 동안 보관된 뒤 자동으로 삭제</td></tr>
+</tbody>
+</table></div>
+<p>다른 법령이 보존을 요구하면 그 기간 동안 분리해 보관합니다. 현재 서비스는 유료 결제를 제공하지 않습니다.</p>
+
+<h2 id="s4">4. 개인정보의 제3자 제공</h2>
+<p>운영자는 이용자의 개인정보를 <a href="#s1">1항</a>의 목적 범위에서만 처리하며, 이용자의 동의나 법률의 특별한 규정이 있는 경우를 제외하고 제3자에게 제공하지 않습니다.</p>
+<p>보상형 광고와 광고 ID 처리는 Google이 자신의 방침에 따라 직접 수행합니다(<a href="#s7">7항</a>). 광고 보상 요청에는 무작위 티켓을 사용합니다.</p>
+<p>Garmin 연동은 이용자가 Garmin에서 직접 동의해 Garmin이 운영자에게 정보를 보내는 방식이며, 운영자는 Garmin에 이용자의 OneStep 정보를 보내지 않습니다.</p>
+
+<h2 id="s5">5. 개인정보 처리의 위탁</h2>
+<p>운영자는 원활한 서비스 제공을 위해 다음과 같이 처리 업무를 위탁합니다. 수탁자 모두 국외 회사이므로 이전 내용은 <a href="#s6">6항</a>에 적었습니다.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>수탁자</th><th>위탁 업무</th></tr></thead>
+<tbody>
+<tr><td>Supabase</td><td>회원 인증, 데이터베이스 저장, 서버(API) 운영</td></tr>
+<tr><td>OpenAI, L.L.C.</td><td>사진 속 글자 인식과 운동 일정 초안 생성, AI 코치 답변 생성</td></tr>
+</tbody>
+</table></div>
+<p>운영자는 위탁 계약(각 사의 데이터 처리 약관)으로 위탁 업무 외 처리 금지, 안전성 확보 조치, 재위탁 제한, 관리·감독, 손해배상 등을 정하고, 수탁자가 개인정보를 안전하게 처리하는지 감독합니다. 위탁 업무나 수탁자가 바뀌면 이 방침으로 알립니다.</p>
+<p>Google·네이버 로그인을 쓰면 이용자는 해당 회사에 직접 로그인하며, 운영자는 그 회사가 이용자 동의를 받아 전달한 정보만 받습니다. Garmin도 같은 방식으로 이용자가 동의한 러닝 기록을 보내 주는 정보의 출처이며, 운영자가 처리를 위탁한 수탁자가 아닙니다.</p>
+
+<h2 id="s6">6. 개인정보의 국외 이전</h2>
+<p>운영자는 다음과 같이 개인정보를 국외로 이전(처리 위탁·보관)합니다. 이전은 이용자가 해당 기능을 쓸 때 암호화된 네트워크(HTTPS)로 이루어집니다. Supabase에 저장하는 데이터는 대한민국(서울) 리전의 데이터베이스에 보관되지만, 수탁자인 Supabase가 서비스 운영과 유지보수를 위해 국외에서 원격으로 접근할 수 있으므로 국외 이전으로 함께 적습니다.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>이전받는 자 (연락처)</th><th>국가</th><th>이전 항목</th><th>이용 목적</th><th>보유 기간</th></tr></thead>
+<tbody>
+<tr>
+  <td>Supabase<br>(<a href="https://supabase.com/privacy">개인정보 문의</a>)</td>
+  <td>데이터 저장: 대한민국(서울, AWS ap-northeast-2)<br>국외에서 운영·유지보수를 위한 원격 접근 가능</td>
+  <td><a href="#s2">2항</a>의 항목 중 사진·AI 대화 원문과 광고 SDK 정보를 제외한 전부. 사진과 AI 대화는 서버(Edge Function)를 거쳐 OpenAI로 전달될 뿐 저장되지 않음</td>
+  <td>회원 인증, 데이터 저장, 서버 운영</td>
+  <td><a href="#s3">3항</a>과 같음</td>
+</tr>
+<tr>
+  <td>OpenAI, L.L.C.<br>(privacy@openai.com)</td>
+  <td>미국</td>
+  <td>분석할 사진, AI 코치 질문·대화, 운동 기록 요약과 목표. 워치 기록(Garmin, Samsung Health)은 OpenAI를 비롯한 어떤 AI 서비스에도 보내지 않으며 AI 학습에 쓰이지 않음. 계정 프로필은 요청에 첨부하지 않지만 이용자가 입력한 내용이나 사진에 개인정보가 있을 수 있음</td>
+  <td>사진 인식, AI 코치 답변 생성</td>
+  <td>운영자는 응답 저장 기능을 끄고(<code>store: false</code>) 요청하며, OpenAI는 API로 받은 데이터를 모델 학습에 사용하지 않습니다. OpenAI는 남용 모니터링을 위해 요청 내용을 최대 30일 동안 보관할 수 있으며(법령이 더 긴 보관을 요구하는 경우 제외), 그 뒤 삭제합니다. (<a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI 데이터 관리 안내</a>)</td>
+</tr>
+<tr>
+  <td>Google LLC<br>(<a href="https://support.google.com/policies/contact/general_privacy_form">개인정보 문의</a>)</td>
+  <td>미국</td>
+  <td>광고 ID, 기기·앱 정보, IP 주소 기반 대략적 위치, 광고 상호작용, 진단 정보</td>
+  <td>보상형 광고 표시와 성과 측정, 부정 사용 방지</td>
+  <td>Google 개인정보처리방침에 따름</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>거부 방법과 불이익:</strong> 국외 이전을 원하지 않으면 회원 가입을 하지 않거나 계정을 삭제할 수 있습니다. Supabase로의 이전은 서비스 제공에 꼭 필요하므로 거부하면 서비스를 이용할 수 없습니다. 사진 분석과 AI 코치를 쓰지 않으면 OpenAI로 이전되지 않으며, 다른 기능은 그대로 이용할 수 있습니다. 보상형 광고를 보지 않거나 광고 ID를 삭제하면 Google로의 광고 관련 이전을 줄일 수 있으며, 이 경우 광고 보상만 받을 수 없습니다.</p>
+
+<h2 id="s7">7. 광고(보상형 광고)</h2>
+<blockquote>
+<p>OneStep은 AI 사용 횟수를 모두 사용한 이용자가 원할 때에만 Google AdMob 보상형 광고를 표시합니다. 광고를 보여 주고 성과를 측정하며 부정 사용을 막기 위해 Google Mobile Ads SDK가 광고 ID, 기기 및 앱 정보, IP 주소로 추정한 대략적인 위치, 광고 상호작용 정보, 비정상 종료 로그 등 진단 정보를 수집하여 Google에 전송할 수 있습니다. 이 정보는 <a href="https://policies.google.com/privacy">Google의 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites">파트너 사이트에서의 데이터 사용 안내</a>에 따라 처리됩니다.</p>
+<p>OneStep 서버는 광고 보상 지급을 위해 Google이 보낸 거래 ID, 광고 단위 ID, 지급 결과와 시각을 계정과 연결하여 30일 동안 보관한 뒤 삭제합니다. 이메일·이름 등 계정 정보는 Google에 보내지 않습니다.</p>
+<p style="margin:0">이용자는 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있으며, 동의가 필요한 지역에서는 앱의 ‘광고 개인정보 설정’에서 선택을 변경할 수 있습니다. 계정을 삭제하면 광고 보상 기록도 함께 삭제됩니다.</p>
+</blockquote>
+<p>광고 보상은 운영자 서버가 Google의 서버 측 확인(SSV) 결과를 검증한 뒤에만 지급합니다. 이때 앱이 Google에 넘기는 값은 운영자가 무작위로 만든 보상 티켓 참조뿐이며, 계정을 식별하는 값은 포함하지 않습니다. 광고 콘텐츠 등급은 ‘T(청소년)’ 이하로 제한합니다.</p>
+
+<h2 id="s8">8. 개인정보의 파기 절차와 방법</h2>
+<ol>
+  <li><strong>절차:</strong> 이용자가 계정을 삭제하면 계정과 연결된 프로필, 변경 이력, 운동 기록과 목표, 로그인 정보, AI 역할, 광고 보상 기록, AI 답변 신고가 하나의 데이터베이스 작업으로 함께 삭제됩니다. Garmin 연동 토큰과 워치 기록도 함께 삭제하고, Garmin에 연동 해제를 요청합니다. 보유 기간이 정해진 기록(보상 티켓, 보상 지급 기록, AI 사용 횟수)은 예약 작업이 기간이 지난 기록을 주기적으로 삭제합니다.</li>
+  <li><strong>방법:</strong> 전자적 파일은 복구할 수 없도록 데이터베이스에서 삭제합니다. 운영자는 개인정보를 종이로 출력해 보관하지 않습니다.</li>
+  <li>삭제한 데이터가 Supabase의 백업에 남아 있는 경우, 이용 중인 요금제에 따라 정해진 백업 보존 기간이 지나면 자동으로 지워집니다.</li>
+</ol>
+
+<h2 id="s9">9. 정보주체와 법정대리인의 권리·의무와 행사 방법</h2>
+<p>이용자는 언제든지 개인정보 열람, 정정, 삭제, 처리정지, 동의 철회를 요구할 수 있습니다.</p>
+<ul>
+  <li><strong>열람·정정:</strong> 앱의 <em>더보기 탭 → 기본 정보</em>에서 프로필을 확인하고 고칠 수 있으며, 운동 기록은 앱에서 직접 수정·삭제할 수 있습니다.</li>
+  <li><strong>계정 삭제(앱):</strong> <em>더보기 탭 → 기본 정보 → 계정 및 데이터 삭제</em>에서 로그인 방법으로 다시 인증하면 즉시 삭제됩니다.</li>
+  <li><strong>계정 삭제(웹):</strong> 앱을 설치하지 않고도 <a href="https://onestep-app.github.io/account-deletion/">계정 삭제 안내 페이지</a>(https://onestep-app.github.io/account-deletion/)에서 삭제 방법, 삭제되는 데이터와 남는 데이터, 이메일 요청 방법을 확인할 수 있습니다.</li>
+  <li><strong>계정 삭제(이메일):</strong> 앱을 쓸 수 없으면 계정 이메일 주소에서 가입 이메일과 로그인 방법을 적어 <a href="mailto:onestepgaza@gmail.com">onestepgaza@gmail.com</a>로 삭제를 요청할 수 있습니다. 본인 확인 후 지체 없이 삭제하며, 요청을 받은 날부터 10일 이내에 처리 결과를 알려 드립니다.</li>
+  <li><strong>워치 연동 해제:</strong> <em>더보기 탭 → 워치 연동</em>에서 해제할 수 있으며, Garmin Connect 앱의 연결된 앱 설정에서도 해제할 수 있습니다.</li>
+  <li><strong>광고 동의 변경:</strong> 동의가 필요한 지역에서는 <em>더보기 탭 → 광고 개인정보 설정</em>에서 변경할 수 있습니다.</li>
+  <li>그 밖의 요구는 <a href="#s13">13항</a>의 연락처로 보내 주시면 10일 이내에 처리 결과를 알려 드립니다. 대리인을 통해 요구하려면 위임장을 함께 보내 주세요.</li>
+</ul>
+<p>법령이 보관을 요구하거나 다른 사람의 권리를 침해할 우려가 있는 경우 요구가 제한될 수 있으며, 이 경우 그 사유를 알려 드립니다.</p>
+
+<h2 id="s10">10. 만 14세 미만 아동의 개인정보</h2>
+<p>서비스는 만 14세 이상만 가입할 수 있으며, 만 14세 미만 아동의 개인정보는 수집하지 않습니다. 가입할 때 ‘만 14세 이상입니다’ 확인을 필수로 받으며, 확인하지 않으면 가입할 수 없습니다. 만 14세 미만 아동이 가입한 사실을 알게 되면 해당 계정과 개인정보를 지체 없이 삭제합니다.</p>
+
+<h2 id="s11">11. 개인정보의 안전성 확보 조치</h2>
+<ul>
+  <li><strong>전송 구간 암호화:</strong> 앱과 서버, 서버와 외부 서비스 사이의 통신은 HTTPS로 암호화합니다.</li>
+  <li><strong>비밀번호 보호:</strong> 비밀번호는 Supabase Auth가 단방향 암호화해 저장하며 운영자도 원문을 알 수 없습니다.</li>
+  <li><strong>접근 통제:</strong> 운동 기록, 로그인 정보, AI 사용·보상·신고 기록은 외부에서 직접 접근할 수 없는 비공개 영역에 두고, 행 단위 보안(RLS)과 검증된 서버 함수로만 처리합니다. 데이터베이스 관리 키는 서버에만 둡니다.</li>
+  <li><strong>세션 관리:</strong> 한 계정은 마지막으로 로그인한 기기 하나에서만 쓸 수 있고, 계정 삭제처럼 중요한 작업은 다시 로그인한 새 세션으로만 진행합니다.</li>
+  <li><strong>식별 최소화:</strong> AI 사용 횟수는 이메일·식별자 원문 대신 서버 비밀키로 변환한 값으로 관리하고, 광고 보상에는 무작위 티켓만 사용합니다. 서버 로그에 인증 정보, 사진, 대화 내용을 남기지 않습니다.</li>
+  <li><strong>기기 내 보호:</strong> 로그인 정보는 기기의 보안 저장소에 암호화해 보관합니다.</li>
+  <li><strong>관리적 조치:</strong> 관리자 계정은 업무에 필요한 최소한의 권한만 부여하고, 관리자 계정에 2단계 인증을 적용합니다.</li>
+</ul>
+
+<h2 id="s12">12. 개인정보 자동 수집 장치의 설치·운영과 거부</h2>
+<p>앱은 웹 쿠키를 사용하지 않습니다. 다만 다음과 같은 방식으로 정보가 자동으로 수집될 수 있습니다.</p>
+<ul>
+  <li><strong>광고 ID:</strong> 보상형 광고를 위해 Google Mobile Ads SDK가 Android 광고 ID(AD_ID 권한)를 사용합니다. Android 기기의 <em>설정 → 개인정보 보호(또는 Google) → 광고</em>에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 삭제해도 앱의 다른 기능에는 영향이 없습니다.</li>
+  <li><strong>광고 동의:</strong> 유럽경제지역·영국 등 동의가 필요한 지역에서는 처음 광고를 보기 전에 Google의 동의 양식을 표시하며, 거부해도 광고 보상 외의 기능은 그대로 이용할 수 있습니다.</li>
+  <li><strong>접속 기록:</strong> 서버와 Supabase는 요청을 처리하면서 IP 주소, 요청 시각 등 접속 기록을 남길 수 있습니다.</li>
+  <li><strong>공지 확인:</strong> 앱은 시작할 때 GitHub에 공개된 공지 파일을 내려받으며, 이 과정에서 GitHub에 IP 주소 등 일반적인 요청 정보가 전달됩니다. 계정 정보는 보내지 않습니다.</li>
+</ul>
+
+<h2 id="s13">13. 개인정보 보호책임자</h2>
+<p>운영자는 개인정보 처리에 관한 업무를 총괄하고 관련 불만 처리와 피해 구제를 위해 아래와 같이 개인정보 보호책임자를 지정합니다.</p>
+<ul>
+  <li>담당: OneStep 운영자</li>
+  <li>직책: 대표</li>
+  <li>이메일: <a href="mailto:onestepgaza@gmail.com">onestepgaza@gmail.com</a></li>
+</ul>
+
+<h2 id="s14">14. 권익침해 구제 방법</h2>
+<p>개인정보 침해에 대한 신고나 상담이 필요하면 아래 기관에 문의할 수 있습니다.</p>
+<ul>
+  <li>개인정보분쟁조정위원회: (국번 없이) 1833-6972, <a href="https://www.kopico.go.kr">www.kopico.go.kr</a></li>
+  <li>개인정보침해신고센터: (국번 없이) 118, <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a></li>
+  <li>대검찰청: (국번 없이) 1301, <a href="https://www.spo.go.kr">www.spo.go.kr</a></li>
+  <li>경찰청: (국번 없이) 182, <a href="https://ecrm.police.go.kr">ecrm.police.go.kr</a></li>
+</ul>
+
+<h2 id="s15">15. 개인정보처리방침의 변경</h2>
+<p>이 방침(버전 1.3)은 2026년 12월 8일부터 적용됩니다. 내용을 추가·삭제·수정하면 시행 7일 전부터 앱 공지 또는 이 페이지로 알리며, 이용자 권리에 중요한 변경은 30일 전부터 알립니다.</p>
+<h3>변경 이력</h3>
+<ul>
+  <li><strong>버전 1.3</strong> (시행 2026년 12월 8일): 워치 기록(Garmin, Samsung Health)을 AI 코치 등 AI 서비스로 보내지 않도록 변경함.</li>
+  <li><strong>버전 1.2</strong> (시행 2026년 12월 8일): Garmin 워치 러닝 기록 연동(러닝 요약, 심박수, 경로)과 건강정보 별도 동의를 추가함.</li>
+  <li><strong>버전 1.1</strong> (시행 2026년 12월 7일): 사진·카메라와 OpenAI 처리, AI 한도 및 광고 보상 기록의 보관 기간을 명확히 하고, 계정 삭제 안내 링크와 실제 앱 메뉴를 반영함.</li>
+  <li><strong>버전 1.0</strong> (시행 2026년 12월 3일): 최초 제정.</li>
+</ul>
+
+<footer>
+<p>OneStep · 운영자: OneStep · 문의 <a href="mailto:onestepgaza@gmail.com">onestepgaza@gmail.com</a></p>
+</footer>
+</main>
+</body>
+</html>
