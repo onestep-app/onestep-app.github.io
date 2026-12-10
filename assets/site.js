@@ -3,6 +3,18 @@
 (function () {
   'use strict';
   document.documentElement.classList.add('js');
+  var JA = (document.documentElement.lang || '').indexOf('ja') === 0;
+  var T = JA ? {
+    copied: 'コピーしました',
+    selected: 'アドレスを選択しました。コピーのショートカットでコピーしてください。',
+    nth: function (n) { return n + '枚目の画面'; },
+    prev: '前の画面', next: '次の画面'
+  } : {
+    copied: '복사했어요',
+    selected: '주소를 선택했어요. 복사 단축키로 복사해 주세요.',
+    nth: function (n) { return n + '번째 화면'; },
+    prev: '이전 화면', next: '다음 화면'
+  };
 
   var signupToggle = document.getElementById('signup-mail-toggle');
   if (signupToggle) {
@@ -20,7 +32,7 @@
       signupStatus.textContent = '';
       try {
         await navigator.clipboard.writeText(signupAddress.textContent);
-        signupStatus.textContent = '복사했어요';
+        signupStatus.textContent = T.copied;
       } catch (err) {
         signupAddress.focus();
         var range = document.createRange();
@@ -28,7 +40,7 @@
         var selection = window.getSelection();
         selection.removeAllRanges();
         selection.addRange(range);
-        signupStatus.textContent = '주소를 선택했어요. 복사 단축키로 복사해 주세요.';
+        signupStatus.textContent = T.selected;
       }
     });
 
@@ -68,7 +80,7 @@
     items.forEach(function (_, i) {
       var b = document.createElement('button');
       b.type = 'button';
-      b.setAttribute('aria-label', (i + 1) + '번째 화면');
+      b.setAttribute('aria-label', T.nth(i + 1));
       b.addEventListener('click', function () { go(i); });
       dots.appendChild(b);
     });
@@ -79,7 +91,7 @@
     stage.className = 'track-stage';
     track.parentNode.insertBefore(stage, track);
     stage.appendChild(track);
-    [['prev', '이전 화면', 'M15 6l-6 6 6 6'], ['next', '다음 화면', 'M9 6l6 6-6 6']].forEach(function (d) {
+    [['prev', T.prev, 'M15 6l-6 6 6 6'], ['next', T.next, 'M9 6l6 6-6 6']].forEach(function (d) {
       var b = document.createElement('button');
       b.type = 'button';
       b.className = 'arrow side side-' + d[0];

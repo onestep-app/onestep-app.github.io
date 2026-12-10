@@ -30,6 +30,18 @@ body {
   font-size: 16px; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere;
   overflow-x: hidden;
 }
+html[lang="ja"] body {
+  font-family: "Pretendard Site", -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  word-break: normal; line-break: strict;
+}
+.lang-switch { display: inline-flex; align-items: center; gap: 0; margin-right: 4px; }
+.nav .lang-switch a { font-size: 13px; padding: 6px 5px; background: none; }
+.nav .lang-switch a:hover { color: var(--ink); background: none; }
+.nav .lang-switch a[aria-current="true"] { color: var(--ink); background: none; }
+.lang-switch .sep { color: var(--muted); opacity: .5; font-size: 12px; }
+@media (max-width: 420px) { .nav .hide-xs { display: none; } }
+.brand, .nav a { white-space: nowrap; }
+@media (max-width: 520px) { .lang-switch .sep, .nav .lang-switch a[aria-current="true"] { display: none; } }
 img, video { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.02em; }

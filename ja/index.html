@@ -1,0 +1,308 @@
+<!doctype html>
+<!-- 日本語訳: ネイティブ／法務レビュー未完了（2026-12-10 時点）。公開前に確認すること。 -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OneStep:Log — 運動の計画から記録まで</title>
+<meta name="description" content="クロスフィットのWOD・ハイロックス・ランニング・ウェイトトレーニングの計画と結果をひとつにまとめるトレーニング記録アプリ OneStep:Log。写真読み取り、AIコーチ、完了画像デコまで。">
+<link rel="canonical" href="https://onestep-app.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://onestep-app.github.io/">
+<link rel="alternate" hreflang="ja" href="https://onestep-app.github.io/ja/">
+<link rel="alternate" hreflang="x-default" href="https://onestep-app.github.io/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="OneStep:Log — 運動の計画から記録まで">
+<meta property="og:description" content="WOD・ハイロックス・ランニング・ウェイトの計画と記録をひとつに。写真読み取りとAIコーチも。">
+<meta property="og:image" content="https://onestep-app.github.io/assets/img/og.jpg">
+<meta property="og:url" content="https://onestep-app.github.io/ja/">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/pretendard-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="OneStep:Log ホーム"><img src="../assets/img/icon-64.png" width="32" height="32" alt="">OneStep:Log</a>
+    <nav class="nav" aria-label="メインメニュー">
+      <span class="lang-switch"><a href="../" hreflang="ko" lang="ko">한국어</a><span class="sep" aria-hidden="true">|</span><a href="./" hreflang="ja" aria-current="true">日本語</a></span>
+      <a class="hide-sm" href="#features">機能</a>
+      <a class="hide-xs" href="guide/">使い方</a>
+      <a class="nav-cta" href="#join">テスト参加</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow reveal">トレーニング記録アプリ</p>
+        <h1 class="reveal d1">OneStep<span class="colon">:</span>Log</h1>
+        <p class="lead reveal d2">計画したメニューから<br>やり終えた記録まで、ひとつに。</p>
+        <p class="sub reveal d3">クロスフィットのWOD、ハイロックス、ランニング、ウェイトトレーニング。今日のメニューを計画して、終わったら結果を残しましょう。写真1枚で記録を入力でき、気になることはAIコーチに質問できます。</p>
+        <div class="actions reveal d3">
+          <a class="btn" href="#join">テストに参加する</a>
+          <a class="btn ghost" href="guide/">1分でわかる使い方</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal d2">
+        <span class="float-tag t1"><span class="dot"></span>計画 · インターバル 6 km</span>
+        <img class="phone" src="../assets/img/shot-01-home.webp" srcset="../assets/img/shot-01-home.webp 540w, ../assets/img/shot-01-home@2x.webp 720w" sizes="300px" width="540" height="1200" alt="OneStep:Log のホーム画面（韓国語版）。次のトレーニング、トレーニング登録ボタン、完了画像デコ、目標が表示されている。" fetchpriority="high">
+        <span class="float-tag t2"><span class="dot"></span>完了 · 5 km 28:30</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Test CTA -->
+  <section id="join" class="wrap" aria-labelledby="join-title">
+    <div class="cta-card reveal">
+      <div>
+        <h2 id="join-title">テストにご協力ください</h2>
+        <p style="margin-top:8px">OneStep:Log は現在、Android のクローズドテストを準備しています。使ってみて気になった点を教えていただけると、とても助かります。</p>
+      </div>
+      <div>
+        <div class="row">
+          <!--
+            TODO(test-link): Google Play クローズドテストのリンクが用意できたら、下の span を
+            <a class="btn" href="(Play テスト参加 URL)">Google Play でテストに参加</a> に置き換える。
+            リンクができるまでは仮のアドレスを入れない。（韓国語版 index.html と同時に更新すること）
+          -->
+          <span class="btn" role="link" aria-disabled="true" data-placeholder="play-test-link">Google Play テストリンク準備中</span>
+          <span class="btn" role="link" aria-disabled="true">App Store · iOS 準備中</span>
+          <a class="btn ghost" id="signup-mail-fallback" href="mailto:onestepgaza@gmail.com?subject=OneStep%3ALog%20%E3%83%86%E3%82%B9%E3%83%88%E5%8F%82%E5%8A%A0&amp;body=Google%20Play%E3%81%A7%E4%BD%BF%E3%81%86Gmail%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%3A%0A%E3%81%8A%E4%BD%BF%E3%81%84%E3%81%AE%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E3%81%AE%E6%A9%9F%E7%A8%AE%3A%0A">メールで参加を申し込む</a>
+          <button class="btn ghost" type="button" id="signup-mail-toggle" aria-expanded="false" aria-controls="signup-mail-options" hidden>メールで参加を申し込む</button>
+        </div>
+        <div class="signup-mail" id="signup-mail-options" hidden>
+          <div class="row">
+            <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=onestepgaza@gmail.com&amp;su=OneStep%3ALog%20%E3%83%86%E3%82%B9%E3%83%88%E5%8F%82%E5%8A%A0&amp;body=Google%20Play%E3%81%A7%E4%BD%BF%E3%81%86Gmail%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%3A%0A%E3%81%8A%E4%BD%BF%E3%81%84%E3%81%AE%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E3%81%AE%E6%A9%9F%E7%A8%AE%3A%0A" target="_blank" rel="noopener">Gmail で送る</a>
+            <a class="btn ghost" href="mailto:onestepgaza@gmail.com?subject=OneStep%3ALog%20%E3%83%86%E3%82%B9%E3%83%88%E5%8F%82%E5%8A%A0&amp;body=Google%20Play%E3%81%A7%E4%BD%BF%E3%81%86Gmail%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%3A%0A%E3%81%8A%E4%BD%BF%E3%81%84%E3%81%AE%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E3%81%AE%E6%A9%9F%E7%A8%AE%3A%0A">メールアプリで送る</a>
+          </div>
+          <div class="signup-mail-address">
+            <span id="signup-mail-address" tabindex="-1">onestepgaza@gmail.com</span>
+            <button class="btn ghost" type="button" id="signup-mail-copy">アドレスをコピー</button>
+          </div>
+          <p class="note" id="signup-mail-status" role="status"></p>
+        </div>
+        <p class="note" style="margin-top:12px">リンクが公開されたら、ここからすぐに参加できます。ご登録は14歳以上の方に限ります。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch-integration" class="wrap" aria-labelledby="watch-title">
+    <div class="watch-card">
+      <h2 id="watch-title">ウォッチ連携を準備中</h2>
+      <p>Garmin と Samsung Health のランニング記録を OneStep に直接取り込めるよう準備しています。連携が始まったらアプリでお知らせします。</p>
+      <ul class="watch-status" role="list">
+        <li><span>Garmin</span> <span class="watch-state">準備中</span></li>
+        <li><span>Samsung Health</span> <span class="watch-state">準備中</span></li>
+      </ul>
+      <p class="watch-note">ウォッチの記録は AIコーチには使われず、どの AI サービスにも送信しません。<a href="privacy/">プライバシーポリシー</a></p>
+    </div>
+  </section>
+
+  <!-- Workout types -->
+  <section class="section" aria-labelledby="types-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">種目</p>
+        <h2 id="types-title" class="reveal d1">4つのトレーニングを<br>ひとつの記録帳に</h2>
+        <p class="reveal d2">種目ごとに必要な項目は違うから、記録の仕方も種目に合わせました。</p>
+      </div>
+      <div class="types">
+        <article class="type reveal">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></div>
+          <h3>クロスフィット WOD</h3>
+          <p>For Time、AMRAP、EMOM、Tabata。完了タイム・ラウンド数、Rx/Scaled、PR まで。</p>
+        </article>
+        <article class="type reveal d1">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div>
+          <h3>ハイロックス</h3>
+          <p>レース・シミュレーション・トレーニング。標準またはハーフ構成から始めて、区間を変更できます。</p>
+        </article>
+        <article class="type reveal d2">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4" r="2"/><path d="M8 21l3-6 3 2v5M6 12l3-4 4 1 3 3 3 1M11 15l-1-4"/></svg></div>
+          <h3>ランニング</h3>
+          <p>イージーラン、テンポ走、インターバル、ロング走。距離と時間を入れると平均ペースを計算します。</p>
+        </article>
+        <article class="type reveal d3">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 18L18 4M7 21l-4-4M21 7l-4-4M9.5 19.5l-5-5M19.5 9.5l-5-5"/></svg></div>
+          <h3>ウェイトトレーニング</h3>
+          <p>部位や器具から種目を選び、セットごとの重量と回数をカードにまとめます。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan -> Result -->
+  <section class="section" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">計画 → 結果</p>
+        <h2 id="flow-title" class="reveal d1">トレーニング前に計画して、<br>終わったら結果を残す</h2>
+        <p class="reveal d2">計画は<strong style="color:var(--plan)">青</strong>、完了した記録は<strong style="color:var(--accent)">オレンジ</strong>。週間表で、今週がどれだけ埋まったかひと目でわかります。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-step plan reveal">
+          <span class="pill plan" style="justify-self:start">01 計画</span>
+          <h3>日付を選んで目標を書く</h3>
+          <p>種目 → 日付 → トレーニング名・目標の3ステップで予定を保存。今日のWODを貼り付ければ、形式と種目に分けて整理します。</p>
+          <img class="shot" src="../assets/img/shot-02-week2.webp" width="540" height="1200" loading="lazy" decoding="async" alt="週間予定の画面（韓国語版）。日付ごとに完了したトレーニングと予定のトレーニングが分けて表示されている。">
+        </div>
+        <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        <div class="flow-step result reveal d1">
+          <span class="pill done" style="justify-self:start">02 結果</span>
+          <h3>計画を見ながら結果を入力</h3>
+          <p>計画を見ながら完了タイム、ラウンド数、距離、セットを入力します。結果はあとから入力しても大丈夫です。</p>
+          <img class="shot" src="../assets/img/shot-04-wod-result.webp" width="540" height="1200" loading="lazy" decoding="async" alt="WOD の結果入力画面（韓国語版）。Rx と完了タイム 6:42 を入力している。">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">機能</p>
+        <h2 id="features-title" class="reveal d1">記録はもっと速く、<br>トレーニングはもっと楽しく</h2>
+      </div>
+
+      <article class="feature">
+        <div class="feature-head">
+          <p class="count reveal">FEATURE 1 / 3</p>
+          <h3 class="reveal d1"><span class="num">01.</span>写真読み取り</h3>
+          <p class="reveal d2">トレーニングノート、WOD のホワイトボード、ランニングアプリのまとめ画面を撮影するか選んでください。AI が写真の文字を読み取って項目を埋めます。保存する前に自分で確認・修正できます。</p>
+          <a class="more reveal d3" href="guide/#photo">動画で見る →</a>
+        </div>
+        <div class="pair">
+          <figure class="reveal"><img src="../assets/img/shot-05-photo-ai.webp" width="540" height="1200" loading="lazy" decoding="async" alt="写真1枚で記録を入力する画面（韓国語版）。トレーニングノートの写真を AI が読み取り、セットを入力している。"></figure>
+          <figure class="reveal d1"><img src="../assets/img/shot-03-cindy.webp" width="540" height="1200" loading="lazy" decoding="async" alt="クロスフィット WOD の登録画面（韓国語版）。AMRAP の形式、種目、回数が整理されている。"></figure>
+        </div>
+      </article>
+
+      <article class="feature flip">
+        <div class="feature-head">
+          <p class="count reveal">FEATURE 2 / 3</p>
+          <h3 class="reveal d1"><span class="num">02.</span>AIコーチ</h3>
+          <p class="reveal d2">今週の予定や最近の記録、目標を把握しているコーチに質問してみましょう。ペースやルーティンなど気になることに、あなたの記録をもとに答えます。</p>
+          <a class="more reveal d3" href="guide/#coach">動画で見る →</a>
+        </div>
+        <div class="pair">
+          <figure class="reveal"><img src="../assets/img/shot-06-coach.webp" width="540" height="1200" loading="lazy" decoding="async" alt="AIコーチとの会話画面（韓国語版）。今週のトレーニングについての質問に、記録を参照した回答が表示されている。"></figure>
+          <figure class="reveal d1"><img src="../assets/img/shot-07-records.webp" width="540" height="1200" loading="lazy" decoding="async" alt="トレーニング記録の画面（韓国語版）。今週のランニング 5 km、曜日別の距離、最近のトレーニング一覧。"></figure>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-head">
+          <p class="count reveal">FEATURE 3 / 3</p>
+          <h3 class="reveal d1"><span class="num">03.</span>完了画像デコ</h3>
+          <p class="reveal d2">写真や単色の背景にトレーニング記録カードと OneStep スタンプをのせて、今日の「やりきった」画像を作れます。デコはスマートフォンの中で処理され、そのまま保存・共有できます。</p>
+          <a class="more reveal d3" href="guide/#ohunwan">動画で見る →</a>
+        </div>
+        <div class="pair">
+          <figure class="reveal"><img src="../assets/img/shot-08-ohunwan.webp" width="540" height="1200" loading="lazy" decoding="async" alt="完了画像デコの画面（韓国語版）。100 kg × 5 の記録カードと完了スタンプ、PR スタンプ。"></figure>
+          <figure class="reveal d1"><img src="../assets/img/shot-01-home.webp" width="540" height="1200" loading="lazy" decoding="async" alt="ホーム画面の完了画像デコボタンと AIコーチボタン（韓国語版）。"></figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Guide teaser -->
+  <section id="guide" class="section" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">使い方</p>
+        <h2 id="guide-title" class="reveal d1">はじめての方は、<br>この順番でどうぞ</h2>
+        <p class="reveal d2">インストールから5分で最初の記録を残せます。</p>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><div><strong>登録する</strong><span>メールアドレス、Google、NAVER のアカウントで始められます。</span></div></li>
+        <li class="reveal d1"><div><strong>トレーニング登録</strong><span>ホームの「トレーニング登録」で種目 → 日付 → 目標を決めます。</span></div></li>
+        <li class="reveal d2"><div><strong>結果を入力</strong><span>トレーニングが終わったら予定から結果を入力します。写真からでも OK です。</span></div></li>
+        <li class="reveal d3"><div><strong>ふりかえる</strong><span>週間表と記録タブで、達成率やランニング距離を確認します。</span></div></li>
+      </ol>
+
+      <div class="videos" style="margin-top:40px">
+        <a class="vcard reveal" href="guide/#intro">
+          <div class="thumb"><img src="../assets/video/00-intro.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+          <div class="meta"><strong>30秒でわかる紹介</strong><span>種目選択 · 計画 · 結果入力 · 30秒</span></div>
+        </a>
+        <a class="vcard reveal d1" href="guide/#photo">
+          <div class="thumb"><img src="../assets/video/01-photo-recognition.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+          <div class="meta"><strong>写真で記録する</strong><span>写真を選ぶ · 読み取り結果の確認 · 保存 · 36秒</span></div>
+        </a>
+        <a class="vcard reveal" href="guide/#coach">
+          <div class="thumb"><img src="../assets/video/02-ai-coach.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+          <div class="meta"><strong>AIコーチに質問する</strong><span>質問を送る · 回答を確認 · 32秒</span></div>
+        </a>
+        <a class="vcard reveal d1" href="guide/#ohunwan">
+          <div class="thumb"><img src="../assets/video/03-ohunwan.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span></div>
+          <div class="meta"><strong>完了画像デコ</strong><span>スタンプ · 保存 · 共有 · 34秒</span></div>
+        </a>
+      </div>
+      <p class="note" style="margin-top:16px">※ 画面写真と動画は韓国語版のアプリです。</p>
+      <p style="margin-top:28px"><a class="btn" href="guide/">使い方をすべて見る</a></p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">画面ツアー</p>
+        <h2 id="gallery-title" class="reveal d1">OneStep:Log をのぞいてみる</h2>
+        <p class="reveal d2">横にスワイプしてアプリの画面をご覧ください。</p>
+      </div>
+    </div>
+    <div data-carousel>
+      <div class="track" tabindex="0" aria-label="アプリ画面のプレビュー">
+        <figure><img src="../assets/img/shot-01-home.webp" width="540" height="1200" loading="lazy" decoding="async" alt="計画と記録をひとつに：ホーム画面"></figure>
+        <figure><img src="../assets/img/shot-02-week2.webp" width="540" height="1200" loading="lazy" decoding="async" alt="1週間の予定をひと目で：週間予定の画面"></figure>
+        <figure><img src="../assets/img/shot-03-cindy.webp" width="540" height="1200" loading="lazy" decoding="async" alt="クロスフィット WOD もすっきり：WOD 登録画面"></figure>
+        <figure><img src="../assets/img/shot-04-wod-result.webp" width="540" height="1200" loading="lazy" decoding="async" alt="計画どおりに結果を入力：結果入力画面"></figure>
+        <figure><img src="../assets/img/shot-05-photo-ai.webp" width="540" height="1200" loading="lazy" decoding="async" alt="写真1枚で記録を入力：写真読み取り画面"></figure>
+        <figure><img src="../assets/img/shot-06-coach.webp" width="540" height="1200" loading="lazy" decoding="async" alt="あなたの記録を知る AIコーチ：コーチとの会話画面"></figure>
+        <figure><img src="../assets/img/shot-07-records.webp" width="540" height="1200" loading="lazy" decoding="async" alt="週間ランニングと最近のトレーニング：記録画面"></figure>
+        <figure><img src="../assets/img/shot-08-ohunwan.webp" width="540" height="1200" loading="lazy" decoding="async" alt="完了画像デコ：スタンプ編集画面"></figure>
+      </div>
+      <div class="track-ctrl">
+        <button class="arrow" type="button" data-prev aria-label="前の画面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <div class="dots"></div>
+        <span class="count" aria-live="polite">1 / 8</span>
+        <button class="arrow" type="button" data-next aria-label="次の画面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../assets/img/icon-64.png" width="32" height="32" alt="" loading="lazy">OneStep:Log</a>
+    <p>運動の計画から記録まで、一歩ずつ。</p>
+    <nav aria-label="ポリシーと案内">
+      <a href="guide/">使い方</a>
+      <a href="privacy/">プライバシーポリシー</a>
+      <a href="account-deletion/">アカウントとデータの削除</a>
+      <a href="../" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+    <dl>
+      <dt>サービス</dt><dd>OneStep:Log</dd>
+      <dt>運営</dt><dd>OneStep Lab</dd>
+      <dt>お問い合わせ</dt><dd><a href="mailto:onestepgaza@gmail.com">onestepgaza@gmail.com</a></dd>
+    </dl>
+    <p>© 2026 OneStep Lab</p>
+  </div>
+</footer>
+
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

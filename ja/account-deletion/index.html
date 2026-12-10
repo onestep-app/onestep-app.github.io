@@ -1,0 +1,144 @@
+<!doctype html>
+<!-- 日本語訳: ネイティブ／法務レビュー未完了（2026-12-10 時点）。韓国語版 /account-deletion/ を正とし、公開前に確認すること。 -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>OneStep:Log アカウント削除</title>
+<link rel="canonical" href="https://onestep-app.github.io/ja/account-deletion/">
+<link rel="alternate" hreflang="ko" href="https://onestep-app.github.io/account-deletion/">
+<link rel="alternate" hreflang="ja" href="https://onestep-app.github.io/ja/account-deletion/">
+<link rel="alternate" hreflang="x-default" href="https://onestep-app.github.io/account-deletion/">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1c1c1b; --muted: #5d5d58; --line: #e3e2dd;
+    --card: #f6f5f1; --accent: #2f5d3a; --mark: #fff3c4; --mark-fg: #5a4500;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171716; --fg: #ecebe6; --muted: #a9a8a1; --line: #34332f;
+      --card: #22211f; --accent: #9fd0a9; --mark: #4a3d0c; --mark-fg: #ffe9a0;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171716; --fg: #ecebe6; --muted: #a9a8a1; --line: #34332f;
+    --card: #22211f; --accent: #9fd0a9; --mark: #4a3d0c; --mark-fg: #ffe9a0;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 16px; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 8px; }
+  h2 { font-size: 1.15rem; margin: 40px 0 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 20px 0 8px; }
+  p, ul, ol { margin: 0 0 12px; }
+  ul, ol { padding-left: 1.3em; }
+  li { margin-bottom: 4px; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: .9rem; margin-bottom: 24px; }
+  .intro { background: var(--card); border-radius: 12px; padding: 16px; }
+  nav ol { columns: 2; column-gap: 24px; font-size: .92rem; padding-left: 1.4em; }
+  @media (max-width: 520px) { nav ol { columns: 1; } }
+  .ph { background: var(--mark); color: var(--mark-fg); border-radius: 4px; padding: 0 4px; font-weight: 600; }
+  .table-wrap { overflow-x: auto; margin: 0 0 16px; border: 1px solid var(--line); border-radius: 10px; }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .9rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--card); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  blockquote { margin: 0 0 12px; padding: 12px 16px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; }
+  footer { margin-top: 48px; color: var(--muted); font-size: .88rem; }
+  html[lang="ja"] body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; word-break: normal; line-break: strict; }
+  .lang-switch { margin: 0 0 16px; font-size: .88rem; color: var(--muted); }
+  .lang-switch a { text-decoration: none; }
+  .lang-switch a[aria-current="true"] { color: var(--fg); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<p class="lang-switch"><a href="../../account-deletion/" hreflang="ko" lang="ko">한국어</a> | <a href="./" hreflang="ja" aria-current="true">日本語</a></p>
+<h1>OneStep:Log アカウントとデータの削除</h1>
+<p class="meta">アプリ: OneStep:Log · 開発者: OneStep Lab · お問い合わせ <a href="mailto:onestepgaza@gmail.com">onestepgaza@gmail.com</a></p>
+
+<div class="intro">
+<p>このページでは、トレーニング記録アプリ <strong>OneStep:Log</strong>（開発者: OneStep Lab）のアカウントとデータを削除する方法をご案内します。アプリからすぐに削除できるほか、アプリを使えない場合はメールで削除を依頼できます。</p>
+<p style="margin:0">削除したアカウントとデータは復元できません。</p>
+</div>
+
+<h2 id="app">1. アプリから削除する</h2>
+<ol>
+  <li>OneStep:Log アプリを開いてログインします。</li>
+  <li>画面下のタブバーで <strong>その他</strong> をタップします。</li>
+  <li><strong>アカウント管理 → 基本情報</strong> をタップします。画面上部のニックネームカードをタップしても同じ画面が開きます。</li>
+  <li>基本情報画面の下にある <strong>アカウント管理 → アカウントとデータの削除</strong> をタップします。</li>
+  <li>登録したログイン方法でもう一度認証します。
+    <ul>
+      <li>メールアドレスで登録: パスワードを入力し、<em>パスワードで認証してアカウントを削除</em></li>
+      <li>Google ログイン: <em>Google で認証してアカウントを削除</em></li>
+      <li>NAVER ログイン: <em>NAVER で認証してアカウントを削除</em></li>
+    </ul>
+  </li>
+  <li>認証が終わると、アカウントと下記3のデータが<strong>直ちに</strong>削除されます。</li>
+</ol>
+
+<h2 id="email">2. アプリを使わずにメールで依頼する</h2>
+<p>アプリを削除した、またはログインできない場合は、<a href="mailto:onestepgaza@gmail.com?subject=OneStep%3ALog%20%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E5%89%8A%E9%99%A4%E4%BE%9D%E9%A0%BC">onestepgaza@gmail.com</a> 宛てに削除を依頼できます。メールには次の内容をご記入ください。</p>
+<ul>
+  <li>件名: <strong>OneStep:Log アカウント削除依頼</strong></li>
+  <li><strong>ログイン方法:</strong> メールアドレス、Google、NAVER のいずれか</li>
+  <li><strong>アカウントのメールアドレス:</strong> 登録したメールアドレス、または Google・NAVER アカウントのメールアドレス</li>
+  <li>（任意）アプリで使っていたニックネーム</li>
+</ul>
+<blockquote><p style="margin:0"><strong>パスワードは絶対に送らないでください。</strong> 運営者がパスワードや認証コードを尋ねることはありません。</p></blockquote>
+<p><strong>本人確認:</strong> アカウントに登録されたメールアドレスから送信してください。別のアドレスから送信された場合や、メールアドレスが登録されていない NAVER アカウントの場合は、アカウントの持ち主であることを確認するため追加の情報をお願いすることがあります。確認できない場合は削除しません。</p>
+<p><strong>対応期間:</strong> 本人確認が済みしだい遅滞なく削除し、依頼を受け付けた日から <strong>10日以内</strong> に結果をメールでお知らせします。</p>
+
+<h2 id="deleted">3. 削除されるデータ</h2>
+<p>アカウントを削除すると、次のデータが1回のデータベース処理でまとめて直ちに削除されます。</p>
+<ul>
+  <li>アカウントとログイン情報（メールアドレス、暗号化されたパスワード、Google・NAVER の連携情報、ログインセッション）</li>
+  <li>プロフィール（ニックネーム、氏名、身長、体重）とプロフィールの変更履歴</li>
+  <li>トレーニングの予定、記録、目標</li>
+  <li>AI の権限情報、AIコーチの回答に対する報告の記録、AIコーチとの会話（過去の会話を含む）とその要約、添付写真</li>
+  <li>広告リワードのチケットと付与記録、アカウントにひも付く AI リクエスト・回数返却の処理記録</li>
+</ul>
+<p>写真読み取り機能で使った写真は、リクエストの処理にのみ使用します。AIコーチの会話と添付写真はアカウントごとに保存し、退会によってアカウントを削除すると、抜粋した要約とあわせてサーバーのデータベースから削除します。</p>
+
+<h2 id="kept">4. 削除後もしばらく残るデータ</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>データ</th><th>残る理由</th><th>保存期間</th></tr></thead>
+<tbody>
+<tr><td>AI 利用回数の記録</td><td>同じログインで登録し直して利用上限をリセットする不正利用の防止。認証済みのメールアドレス（メール登録）または Google・NAVER のアカウント識別子を変換した値と、当日の利用回数・リワード回数を保持します。日付が変わる前に同じ認証済みメールアドレスまたは同じソーシャルアカウントで登録し直すと、残りの上限が引き継がれます。</td><td>日本時間（韓国時間と同じ）の0時まで保持し、その後の定期処理で削除</td></tr>
+<tr><td>サーバーのアクセス記録（IP アドレス、リクエスト時刻など）</td><td>サービスの運営とセキュリティ。委託先 Supabase が保存</td><td>Supabase の利用プランで定められたログ保存期間が過ぎると自動削除</td></tr>
+<tr><td>データベースのバックアップ</td><td>障害からの復旧</td><td>Supabase の利用プランで定められたバックアップ保存期間が過ぎると自動削除</td></tr>
+<tr><td>OpenAI に送信した写真・AIコーチのリクエスト</td><td>OpenAI による不正利用の監視</td><td>最長30日後に OpenAI が削除（法令でより長い保存が求められる場合を除く）</td></tr>
+<tr><td>法令で保存が求められる情報</td><td>関係法令の遵守</td><td>その法令が定める期間。現在は有料決済がないため、該当する情報はありません</td></tr>
+</tbody>
+</table></div>
+<p>アカウントを削除しても、消えるのは OneStep サービスのデータだけです。次のものはご自身で管理してください。</p>
+<ul>
+  <li>Google・NAVER のアカウント自体は削除されません。連携を解除するには、Google または NAVER のアカウント設定で OneStep との連携を解除してください。</li>
+  <li>スマートフォンのギャラリーに保存した画像（例: 完了画像デコで作った画像）は端末に残ります。ギャラリーから削除してください。</li>
+  <li>広告 ID と広告関連の情報は、Google が自社のポリシーに従って取り扱います。端末の設定で広告 ID をリセットまたは削除できます。</li>
+</ul>
+
+<h2 id="partial">5. アカウントを残して一部のデータだけ削除する</h2>
+<ul>
+  <li><strong>トレーニング記録:</strong> アプリで該当する記録を開き、ご自身で削除できます。</li>
+  <li><strong>プロフィール:</strong> <em>その他 → 基本情報</em> で氏名、身長、体重を修正・削除できます。</li>
+  <li><strong>その他のデータ:</strong> 上記2と同じ方法で <a href="mailto:onestepgaza@gmail.com">onestepgaza@gmail.com</a> にご依頼ください。削除したいデータもあわせてお書きください。</li>
+</ul>
+
+<h2 id="more">6. さらに詳しく</h2>
+<p>個人情報の取扱いについて詳しくは <a href="../privacy/">OneStep プライバシーポリシー</a> をご覧ください。削除の手続きはポリシーの8と9、保存期間は3に記載しています。</p>
+
+<footer>
+<p>OneStep:Log · 開発者 OneStep Lab · お問い合わせ <a href="mailto:onestepgaza@gmail.com">onestepgaza@gmail.com</a></p>
+</footer>
+</main>
+</body>
+</html>
