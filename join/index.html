@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>크루 초대 · OneStep:Log</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>[hidden] { display: none !important; } main.wrap { max-width: 36rem; padding-top: 12vh; }</style>
+  <script type="module" src="./invite.mjs"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/img/icon-64.png" width="32" height="32" alt="">OneStep:Log</a>
+      <nav class="lang-switch" aria-label="Language">
+        <a href="?lang=ko" hreflang="ko" lang="ko">한국어</a>
+        <a href="?lang=ja" hreflang="ja" lang="ja">日本語</a>
+        <a href="?lang=en" hreflang="en" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1 id="title">크루 초대</h1>
+    <p id="instructions">초대 링크에서 크루에 가입할 수 있어요.</p>
+    <div id="invite" hidden>
+      <p><label for="code" id="code-label">초대 코드</label> <input id="code" readonly size="6"></p>
+      <p id="copy-status" role="status"></p>
+      <p>
+        <a id="open" class="btn">앱 열기</a>
+        <button id="copy" class="btn ghost" type="button">코드 복사</button>
+      </p>
+    </div>
+    <p><a id="store" class="btn ghost" href="https://play.google.com/store/apps/details?id=app.hybrid.diary">Google Play에서 설치</a></p>
+    <noscript><p>초대 코드를 보려면 자바스크립트를 켜 주세요.</p></noscript>
+  </main>
+</body>
+</html>
