@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OneStep:Log 使い方ガイド</title>
-<meta name="description" content="OneStep:Log の使い方を短い動画で紹介します。トレーニングの計画と結果入力、写真読み取り、AIコーチ、完了画像デコ。">
+<title>OneStep:Log の使い方</title>
+<meta name="description" content="OneStep:Log の使い方を10秒ほどの短い動画で紹介します。計画と結果の入力、写真の読み取り、AIコーチ、記録カード、ランニングの取り込み。">
 <link rel="canonical" href="https://onestep-app.github.io/ja/guide/">
 <link rel="alternate" hreflang="ko" href="https://onestep-app.github.io/guide/">
 <link rel="alternate" hreflang="ja" href="https://onestep-app.github.io/ja/guide/">
@@ -14,12 +14,12 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="OneStep:Log 使い方ガイド">
-<meta property="og:description" content="トレーニングの計画と結果入力、写真読み取り、AIコーチ、完了画像デコを短い動画で。">
-<meta property="og:image" content="https://onestep-app.github.io/assets/video/00-intro.webp">
+<meta property="og:description" content="計画と結果の入力、写真の読み取り、AIコーチ、記録カード、ランニングの取り込みを短い動画で。">
+<meta property="og:image" content="https://onestep-app.github.io/assets/img/og.jpg">
 <meta property="og:url" content="https://onestep-app.github.io/ja/guide/">
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
-<link rel="preload" href="../../assets/fonts/pretendard-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/pretendard-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
@@ -42,12 +42,13 @@
     <div class="wrap">
       <p class="eyebrow reveal">使い方ガイド</p>
       <h1 class="reveal d1">OneStep:Log の<br>使い方</h1>
-      <p class="reveal d2">動画は1本30秒ほど。音声なしでも、画面の字幕を見ながら操作できます（画面と字幕は韓国語版です）。</p>
+      <p class="reveal d2">動画は1本10秒ほど。音声なしでも、字幕を見ながら操作できます。</p>
       <nav class="toc reveal d3" aria-label="ガイドの目次">
-        <a href="#intro">00 30秒紹介</a>
-        <a href="#photo">01 写真読み取り</a>
-        <a href="#coach">02 AIコーチ</a>
-        <a href="#ohunwan">03 完了画像デコ</a>
+        <a href="#intro">計画から結果まで</a>
+        <a href="#photo">写真で記録する</a>
+        <a href="#coach">AIコーチに質問する</a>
+        <a href="#ohunwan">今日のトレ記録カード</a>
+        <a href="#run">ランニングを取り込んでデコる</a>
         <a href="#faq">よくある質問</a>
       </nav>
     </div>
@@ -55,117 +56,139 @@
 
   <div class="wrap">
     <section id="intro" class="lesson" aria-labelledby="intro-title">
-      <div class="lesson-head">
-        <span class="pill reveal" style="justify-self:start">00 · 30秒</span>
-        <h2 id="intro-title" class="reveal d1"><span class="num">00.</span>計画から結果まで</h2>
-        <p class="reveal d2">OneStep:Log の基本の流れです。トレーニング前に計画し、終わったら結果を残します。</p>
-      </div>
       <div class="player reveal">
-        <video data-guide controls muted playsinline preload="none" width="1920" height="1080" poster="../../assets/video/00-intro.webp" aria-label="30秒の紹介動画">
-          <source src="../../assets/video/00-intro.mp4" type="video/mp4">
-          <a href="../../assets/video/00-intro.mp4">動画ファイルを開く</a>
+        <video data-guide controls muted playsinline preload="none" width="1080" height="1620" poster="../../assets/video/intro-ja.webp" aria-label="計画から結果までの動画">
+          <source src="../../assets/video/intro-ja.mp4" type="video/mp4">
+          <a href="../../assets/video/intro-ja.mp4">動画ファイルを開く</a>
         </video>
       </div>
-      <div style="display:grid;gap:16px">
+      <div class="lesson-text">
+        <p class="lesson-no">01<span data-length="intro-ja">11秒</span></p>
+        <h2 id="intro-title">計画から結果まで</h2>
+        <p class="lesson-lead">トレーニングを計画し、終わったら結果を残す基本の流れです。</p>
         <ol>
-          <li><span><strong>種目を選ぶ</strong> — ホームの「トレーニング登録」で、クロスフィット WOD、ハイロックス、ランニング、ウェイトトレーニングから1つ選びます。</span></li>
-          <li><span><strong>計画する</strong> — 日付を選び、目標や今日の WOD を書いて「予定を保存」をタップします。</span></li>
-          <li><span><strong>結果を入力する</strong> — トレーニング後にその予定を開き、計画を見ながら完了タイムや回数を記録します。</span></li>
+          <li><span>ホームの<strong>トレーニングを登録</strong>をタップし、ランニング、ウェイト、クロスフィット、HYROX から選びます。</span></li>
+          <li><span>日付を選んで計画を書きます。これから行うトレーニングなら、ここで保存して完了です。</span></li>
+          <li><span>今日や過去のトレーニングは<strong>次へ（結果を入力）</strong>から結果も書いて保存します。</span></li>
+          <li><span>ホームの<strong>今週の進捗</strong>と今日の予定で確認します。</span></li>
         </ol>
-        <p class="tip plan"><strong>計画は青色</strong>で表示され、結果を保存すると完了に変わって週の達成率が上がります。</p>
+        <p class="tip">結果がまだわからないときは<strong>結果は後で入力</strong>をタップします。あとでホームの今日の予定や記録タブからそのトレーニングをタップして入力できます。</p>
       </div>
     </section>
 
     <section id="photo" class="lesson" aria-labelledby="photo-title">
-      <div class="lesson-head">
-        <span class="pill reveal" style="justify-self:start">01 · 36秒</span>
-        <h2 id="photo-title" class="reveal d1"><span class="num">01.</span>写真でトレーニングを記録する</h2>
-        <p class="reveal d2">WOD のホワイトボード、トレーニングノート、ランニングアプリのまとめ画面を写真1枚で取り込みます。</p>
-      </div>
       <div class="player reveal">
-        <video data-guide controls muted playsinline preload="none" width="1920" height="1080" poster="../../assets/video/01-photo-recognition.webp" aria-label="写真読み取りの使い方動画">
-          <source src="../../assets/video/01-photo-recognition.mp4" type="video/mp4">
-          <a href="../../assets/video/01-photo-recognition.mp4">動画ファイルを開く</a>
+        <video data-guide controls muted playsinline preload="none" width="1080" height="1620" poster="../../assets/video/photo-ja.webp" aria-label="写真で記録するの動画">
+          <source src="../../assets/video/photo-ja.mp4" type="video/mp4">
+          <a href="../../assets/video/photo-ja.mp4">動画ファイルを開く</a>
         </video>
       </div>
-      <div style="display:grid;gap:16px">
+      <div class="lesson-text">
+        <p class="lesson-no">02<span data-length="photo-ja">11秒</span></p>
+        <h2 id="photo-title">写真で記録する</h2>
+        <p class="lesson-lead">WOD のホワイトボード、トレーニングノート、ランニングアプリのまとめ画面を写真で取り込みます。</p>
         <ol>
-          <li><span>「トレーニング登録」を開いて種目を選びます。</span></li>
-          <li><span>ギャラリーから選ぶか、その場で撮影します。写真を選ぶ前に、今日の AI 残り回数が表示されます。</span></li>
-          <li><span>種目や回数がはっきり写った写真を選ぶと、AI が写真の文字を読み取って項目を埋めます。</span></li>
-          <li><span>入力された内容を確認し、必要なところは自分で修正します。</span></li>
-          <li><span>「次へ」で完了タイムなどの結果を入れ、「トレーニング登録」をタップすると記録タブで確認できます。</span></li>
+          <li><span>登録で種目と日付を選び、<strong>ギャラリーから選択</strong>または<strong>写真を撮る</strong>をタップします。</span></li>
+          <li><span>AI が写真の文字を読み取り、入力欄を埋めます。</span></li>
+          <li><span>入力された内容を確認し、違うところは自分で直します。</span></li>
+          <li><span><strong>次へ（結果を入力）</strong>で完了タイムなどの結果を書いて保存します。</span></li>
         </ol>
-        <p class="tip">写真読み取りを使うと、選んだ写真が AI 処理のため OpenAI に送信されます。写真は運営者のサーバーには保存しません。</p>
+        <p class="tip">選んだ写真は、文字を読み取るため OpenAI に送信されます。名前や地図が写っている場合は切り取ってから選んでください。本日の AI 残り回数は写真ボタンの下に表示されます。</p>
       </div>
     </section>
 
     <section id="coach" class="lesson" aria-labelledby="coach-title">
-      <div class="lesson-head">
-        <span class="pill reveal" style="justify-self:start">02 · 32秒</span>
-        <h2 id="coach-title" class="reveal d1"><span class="num">02.</span>AIコーチに質問する</h2>
-        <p class="reveal d2">今週の予定や最近の記録、目標をもとに、トレーニングの質問に答えます。</p>
-      </div>
       <div class="player reveal">
-        <video data-guide controls muted playsinline preload="none" width="1920" height="1080" poster="../../assets/video/02-ai-coach.webp" aria-label="AIコーチの使い方動画">
-          <source src="../../assets/video/02-ai-coach.mp4" type="video/mp4">
-          <a href="../../assets/video/02-ai-coach.mp4">動画ファイルを開く</a>
+        <video data-guide controls muted playsinline preload="none" width="1080" height="1620" poster="../../assets/video/coach-ja.webp" aria-label="AIコーチに質問するの動画">
+          <source src="../../assets/video/coach-ja.mp4" type="video/mp4">
+          <a href="../../assets/video/coach-ja.mp4">動画ファイルを開く</a>
         </video>
       </div>
-      <div style="display:grid;gap:16px">
+      <div class="lesson-text">
+        <p class="lesson-no">03<span data-length="coach-ja">9秒</span></p>
+        <h2 id="coach-title">AIコーチに質問する</h2>
+        <p class="lesson-lead">今週の予定や最近の記録、目標をもとに答えます。</p>
         <ol>
-          <li><span>ホーム右下の <strong>AIコーチ</strong> をタップします。</span></li>
-          <li><span>おすすめの質問を選ぶか、下の入力欄に直接書きます。</span></li>
-          <li><span>右側の矢印ボタンで質問を送ります。</span></li>
-          <li><span>回答と一緒に、コーチが参照したトレーニング記録も確認してみましょう。</span></li>
+          <li><span>ホーム右下の<strong>AIコーチ</strong>をタップします。</span></li>
+          <li><span>おすすめの質問をタップするか、入力欄に書いて送信します。</span></li>
+          <li><span>回答の下の<strong>参考にしたトレーニング記録</strong>で、どの記録をもとにした回答かを確認します。</span></li>
         </ol>
-        <p class="tip">AIコーチは医学的な診断や治療は行いません。不適切な回答はアプリからすぐに報告できます。会話を続けられるよう、会話と添付写真はアカウントごとにサーバーに保存されます（<a href="../privacy/#s2">詳しく</a>）。</p>
+        <p class="tip">AIコーチは医学的な診断や治療を行いません。不適切な回答は、回答の下の<strong>この回答を報告</strong>からお知らせください。会話と添付した写真は30日が過ぎると削除されます。</p>
       </div>
     </section>
 
     <section id="ohunwan" class="lesson" aria-labelledby="ohunwan-title">
-      <div class="lesson-head">
-        <span class="pill reveal" style="justify-self:start">03 · 34秒</span>
-        <h2 id="ohunwan-title" class="reveal d1"><span class="num">03.</span>完了画像デコ</h2>
-        <p class="reveal d2">今日のトレーニングを1枚の写真にまとめて、保存・共有します。</p>
-      </div>
       <div class="player reveal">
-        <video data-guide controls muted playsinline preload="none" width="1920" height="1080" poster="../../assets/video/03-ohunwan.webp" aria-label="完了画像デコの使い方動画">
-          <source src="../../assets/video/03-ohunwan.mp4" type="video/mp4">
-          <a href="../../assets/video/03-ohunwan.mp4">動画ファイルを開く</a>
+        <video data-guide controls muted playsinline preload="none" width="1080" height="1620" poster="../../assets/video/decorate-ja.webp" aria-label="今日のトレ記録カードの動画">
+          <source src="../../assets/video/decorate-ja.mp4" type="video/mp4">
+          <a href="../../assets/video/decorate-ja.mp4">動画ファイルを開く</a>
         </video>
       </div>
-      <div style="display:grid;gap:16px">
+      <div class="lesson-text">
+        <p class="lesson-no">04<span data-length="decorate-ja">11秒</span></p>
+        <h2 id="ohunwan-title">今日のトレ記録カード</h2>
+        <p class="lesson-lead">今日のトレーニングを1枚の写真にまとめて、保存・共有します。</p>
         <ol>
-          <li><span>ホームの <strong>完了画像デコ</strong> を開き、デコする写真を選びます。単色の背景も選べます。</span></li>
-          <li><span>下のスタンプタブで、好きなデザインをタップします。</span></li>
-          <li><span>スタンプをドラッグして動かし、角のハンドルでサイズを調整します。</span></li>
-          <li><span>保存タブでギャラリーに保存するか、共有で友だちに送ります。</span></li>
+          <li><span>下の<strong>カード</strong>タブを開き、カードにする記録を選びます。</span></li>
+          <li><span><strong>ギャラリーから選択</strong>で写真を入れると、記録カードも一緒にのります。テンプレートで配置を変えられます。</span></li>
+          <li><span><strong>スタンプ</strong>で好きなデザインをタップします。ドラッグで移動し、角でサイズを変えます。</span></li>
+          <li><span><strong>保存</strong>からギャラリーに保存するか、共有します。</span></li>
         </ol>
-        <p class="tip">デコはスマートフォンの中で処理されます。記録タブからトレーニング記録カードを一緒にのせることもできます。</p>
+        <p class="tip">編集はスマートフォンの中で処理されます。画面のグリッドと選択枠は保存されません。写真がないときは単色の背景を選べます。</p>
       </div>
     </section>
 
-    <section id="faq" class="lesson" aria-labelledby="faq-title" style="display:block">
-      <div class="lesson-head" style="margin-bottom:24px">
-        <h2 id="faq-title">よくある質問</h2>
+    <section id="run" class="lesson" aria-labelledby="run-title">
+      <div class="player reveal">
+        <video data-guide controls muted playsinline preload="none" width="1080" height="1620" poster="../../assets/video/run-ja.webp" aria-label="ランニングを取り込んでデコるの動画">
+          <source src="../../assets/video/run-ja.mp4" type="video/mp4">
+          <a href="../../assets/video/run-ja.mp4">動画ファイルを開く</a>
+        </video>
       </div>
+      <div class="lesson-text">
+        <p class="lesson-no">05<span data-length="run-ja">11秒</span></p>
+        <h2 id="run-title">ランニングを取り込んでデコる</h2>
+        <p class="lesson-lead">Samsung Health や Apple ヘルスケアのランニングを取り込み、ルートを写真にのせます。動画のランニングはサンプル記録です。</p>
+        <ol>
+          <li><span><strong>その他 → ウォッチ連携</strong>で、Android は Samsung Health、iPhone は Apple ヘルスケアを一度連携します。その後はアプリを開くと新しいランニングが自動で登録されます。</span></li>
+          <li><span>ホームの<strong>今日の予定</strong>でランニングをタップし、距離、タイム、ペース、ルートを見ます。</span></li>
+          <li><span>結果画面の下の<strong>デコレーション</strong>をタップします。</span></li>
+          <li><span>写真を選ぶと、記録とランニングルートが写真の上にのります。</span></li>
+        </ol>
+        <p class="tip">自宅の近くがわからないように、カードではルートの<strong>最初と最後の200 mを標準で隠します。</strong>ルートは、位置情報の読み取りを許可した屋外のランニングだけに表示されます。</p>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">よくある質問</h2>
       <div class="faq">
         <details>
           <summary>どのアカウントで登録できますか？</summary>
-          <p>メールアドレス、Google、NAVER のアカウントで登録できます。ご登録は14歳以上の方に限ります。</p>
+          <p>Android ではメールアドレス、Google、NAVER のアカウントで登録できます。ログイン方法ごとに別のアカウントになるため、いつも同じ方法でログインしてください。ご登録は14歳以上の方に限ります。</p>
         </details>
         <details>
           <summary>AI 機能は無制限ですか？</summary>
-          <p>写真読み取りと AIコーチには1日の利用回数の上限があります。使い切ったときは、希望する場合に限りリワード広告を見て回数を追加できます。回数は毎日0時（日本時間）にリセットされます。</p>
+          <p>写真の読み取りと AIコーチには1日の利用回数の上限があります。回数は毎日0時（日本時間）に戻ります。使い切ったときに、広告を見て回数を追加できる場合があります。</p>
         </details>
         <details>
-          <summary>結果をすぐに入力できませんでした。</summary>
-          <p>大丈夫です。過去の日付の予定からでも結果を入力できます。結果画面で「結果はあとで入力」を選ぶと、計画だけが保存されます。</p>
+          <summary>過去のトレーニングも記録できますか？</summary>
+          <p>はい。登録で過去の日付を選ぶか、記録タブの週表示で過去の予定をタップして結果を入力します。</p>
+        </details>
+        <details>
+          <summary>週間スケジュールはどこにありますか？</summary>
+          <p>記録タブの<strong>週</strong>表示にあります。月表示ではカレンダーで1か月を見られます。</p>
+        </details>
+        <details>
+          <summary>Garmin の記録も取り込めますか？</summary>
+          <p>まだ対応していません。現在は Samsung Health と Apple ヘルスケアに対応しています。</p>
+        </details>
+        <details>
+          <summary>アプリの言語は変えられますか？</summary>
+          <p>その他 → 言語で、한국어、日本語、English から選べます。自動にすると端末の言語に合わせて表示します。</p>
         </details>
         <details>
           <summary>アカウントとデータを削除したいです。</summary>
-          <p>アプリの「その他」→「基本情報」→「アカウントとデータの削除」からいつでも削除できます。詳しくは<a href="../account-deletion/">アカウントとデータの削除</a>をご覧ください。</p>
+          <p>その他 → 基本情報 → アカウントとデータの削除から削除できます。詳しくは<a href="../account-deletion/">アカウントとデータの削除</a>をご覧ください。</p>
         </details>
         <details>
           <summary>不具合や要望はどこに送ればいいですか？</summary>
@@ -179,10 +202,10 @@
     <div class="cta-card reveal">
       <div>
         <h2>実際に使ってみたい方へ</h2>
-        <p style="margin-top:8px">Android クローズドテストのリンクが公開されたら、ホームの「テスト参加」からすぐに始められます。</p>
+        <p style="margin-top:8px">Android はクローズドテスト実施中です。iOS は App Store 審査中です。</p>
       </div>
       <div class="row">
-        <a class="btn" href="../#join">テスト参加のご案内</a>
+        <a class="btn" href="../#join">テストのご案内</a>
         <a class="btn ghost" href="../">OneStep:Log の紹介</a>
       </div>
     </div>
